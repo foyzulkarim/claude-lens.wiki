@@ -10,6 +10,7 @@ land under Unphased.
 ## Phase 0 — Spec closure & repo prep ✓ done
 
 - [issue-007 — Move V1 app into legacy/ (#7)](issue-007)
+- [issue-008 — Synthetic JSONL fixtures (#8)](issue-008)
 - [issue-009 — npm name check (#9)](issue-009)
 - [issue-011 — GitHub project scaffolding (#11)](issue-011)
 - [issue-012 — Data inventory (observed-field evidence) (#12)](issue-012)
@@ -22,3 +23,7 @@ land under Unphased.
 - [issue-015 — CI (#15)](issue-015)
 - [issue-016 — Storybook setup (#16)](issue-016)
 - [issue-017 — Linting + formatting (#17)](issue-017)
+
+## Phase 2 — Data engine ◐ in progress
+
+- [issue-018 — Shared contracts (#18)](issue-018)

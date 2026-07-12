@@ -1,6 +1,6 @@
 # Issue #13 — Scaffold three-root TS package
 
-**Plan task:** #P1-1 · **Phase:** 1 — Bootstrapping · **Closed:** 2026-07-10 · [GitHub issue #13](https://github.com/foyzulkarim/claude-lens/issues/13)
+**Plan task:** #P1-1 · **Phase:** 1 — Bootstrapping · **PR(s):** — (branch review) · **Closed:** 2026-07-10 · [GitHub issue #13](https://github.com/foyzulkarim/claude-lens/issues/13)
 
 Scaffolded the V2 skeleton: one npm package with `shared/`, `server/`, `client/` strict-TS roots,
 the architecture §2 dependency lists, the root `package.json` runtime pins, and (absorbed from

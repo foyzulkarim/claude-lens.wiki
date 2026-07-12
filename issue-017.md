@@ -6,6 +6,11 @@ Adopted Biome as the single lint+format tool across all three TS roots, wired in
 npm script. Biome was kept as the default (single fast tool, fits the minimal-tooling ethos) rather
 than switching to ESLint + Prettier. Config lives at repo root; `legacy/` excluded.
 
+## Docs
+
+- [Review](issue-017/CODE-REVIEW-PR-63) — code review of PR #63: ✅ approve, four findings (one
+  Medium `files.includes` scoping gap, three Low), all fixed in commit `84454ef` and re-verified
+
 ## Outcome
 
 `npm run lint` and `npm run format:check` pass on the skeleton; a deliberately misformatted file

@@ -4,6 +4,7 @@
 
 ### Phase 0 — Spec closure & repo prep
 - [issue-007](issue-007)
+- [issue-008](issue-008)
 - [issue-009](issue-009)
 - [issue-011](issue-011)
 - [issue-012](issue-012)
@@ -15,3 +16,6 @@
 - [issue-015](issue-015)
 - [issue-016](issue-016)
 - [issue-017](issue-017)
+
+### Phase 2 — Data engine
+- [issue-018](issue-018)
