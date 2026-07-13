@@ -31,3 +31,4 @@ land under Unphased.
 - [Issue-019 #P2-2 — Transcript parser + dedupe](issue-019)
 - [Issue-020 #P2-3 — Discovery + polling](issue-020)
 - [Issue-021 #P2-4 — Tailer](issue-021)
+- [Issue-022 #P2-5 — Warm-start cache](issue-022)
