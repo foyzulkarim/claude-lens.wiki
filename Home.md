@@ -23,6 +23,7 @@ land under Unphased.
 - [Issue-015 #P1-3 — CI](issue-015)
 - [Issue-016 #P1-4 — Storybook setup](issue-016)
 - [Issue-017 #P1-5 — Linting + formatting](issue-017)
+- [Issue-066 #P1-6 — Wiki-archive maintenance: backfill issue-013 PR(s) field; archive #8/#18](issue-066)
 
 ## Phase 2 — Data engine ◐ in progress
 

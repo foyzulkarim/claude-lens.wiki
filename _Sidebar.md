@@ -16,6 +16,7 @@
 - [issue-015](issue-015)
 - [issue-016](issue-016)
 - [issue-017](issue-017)
+- [issue-066](issue-066)
 
 ### Phase 2 — Data engine
 - [issue-018](issue-018)
