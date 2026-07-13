@@ -30,3 +30,4 @@ land under Unphased.
 - [Issue-018 #P2-1 — Shared contracts](issue-018)
 - [Issue-019 #P2-2 — Transcript parser + dedupe](issue-019)
 - [Issue-020 #P2-3 — Discovery + polling](issue-020)
+- [Issue-021 #P2-4 — Tailer](issue-021)
