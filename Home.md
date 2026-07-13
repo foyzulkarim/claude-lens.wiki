@@ -9,21 +9,21 @@ land under Unphased.
 
 ## Phase 0 — Spec closure & repo prep ✓ done
 
-- [issue-007 — Move V1 app into legacy/ (#7)](issue-007)
-- [issue-008 — Synthetic JSONL fixtures (#8)](issue-008)
-- [issue-009 — npm name check (#9)](issue-009)
-- [issue-011 — GitHub project scaffolding (#11)](issue-011)
-- [issue-012 — Data inventory (observed-field evidence) (#12)](issue-012)
-- [issue-065 — Harden closed-issue wiki archive convention (#65)](issue-065)
+- [Issue-007 #P0-2 — Move V1 app into legacy/](issue-007)
+- [Issue-008 #P0-3 — Synthetic JSONL fixtures](issue-008)
+- [Issue-009 #P0-4 — npm name check](issue-009)
+- [Issue-011 #P0-6 — GitHub project scaffolding](issue-011)
+- [Issue-012 #P0-7 — Data inventory (observed-field evidence)](issue-012)
+- [Issue-065 #P0-8 — Harden closed-issue wiki archive convention](issue-065)
 
 ## Phase 1 — Bootstrapping ✓ done
 
-- [issue-013 — Scaffold three-root TS package (#13)](issue-013)
-- [issue-014 — Dev & build toolchain (#14)](issue-014)
-- [issue-015 — CI (#15)](issue-015)
-- [issue-016 — Storybook setup (#16)](issue-016)
-- [issue-017 — Linting + formatting (#17)](issue-017)
+- [Issue-013 #P1-1 — Scaffold three-root TS package](issue-013)
+- [Issue-014 #P1-2 — Dev & build toolchain](issue-014)
+- [Issue-015 #P1-3 — CI](issue-015)
+- [Issue-016 #P1-4 — Storybook setup](issue-016)
+- [Issue-017 #P1-5 — Linting + formatting](issue-017)
 
 ## Phase 2 — Data engine ◐ in progress
 
-- [issue-018 — Shared contracts (#18)](issue-018)
+- [Issue-018 #P2-1 — Shared contracts](issue-018)
