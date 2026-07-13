@@ -8,7 +8,7 @@ than switching to ESLint + Prettier. Config lives at repo root; `legacy/` exclud
 
 ## Docs
 
-- [Review](issue-017/CODE-REVIEW-PR-63) — code review of PR #63: ✅ approve, four findings (one
+- [Review](issue-017-CODE-REVIEW-PR-63) — code review of PR #63: ✅ approve, four findings (one
   Medium `files.includes` scoping gap, three Low), all fixed in commit `84454ef` and re-verified
 
 ## Outcome

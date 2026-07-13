@@ -9,7 +9,7 @@ published `dist/`.
 
 ## Docs
 
-- [Review](issue-016/CODE-REVIEW-PR-62) — code review of PR #62 (`/code-review`, high effort, 8 independent
+- [Review](issue-016-CODE-REVIEW-PR-62) — code review of PR #62 (`/code-review`, high effort, 8 independent
   finder angles): ✅ approve (pending human sign-off) — all confirmed findings fixed
 
 ## Outcome

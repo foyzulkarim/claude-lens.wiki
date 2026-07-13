@@ -12,8 +12,8 @@ can consume `shared/`.
 
 ## Docs
 
-- [Architecture](issue-018/ARCH-shared-contracts) — tech choices, module boundaries, task breakdown, field-derivation decisions (A1–A7)
-- [Review](issue-018/CODE-REVIEW-PR-67) — code review of PR #67: ✅ approve, one Medium (scope) finding, two Low typescript-strictness findings, none blocking
+- [Architecture](issue-018-ARCH-shared-contracts) — tech choices, module boundaries, task breakdown, field-derivation decisions (A1–A7)
+- [Review](issue-018-CODE-REVIEW-PR-67) — code review of PR #67: ✅ approve, one Medium (scope) finding, two Low typescript-strictness findings, none blocking
 
 ## Outcome
 

@@ -14,11 +14,11 @@ of it beyond the single-issue #13 baseline.
 
 ## Docs
 
-- [Requirements](issue-065/REQ-wiki-archive-structure) — correlation model, phase grouping, open sub-page
+- [Requirements](issue-065-REQ-wiki-archive-structure) — correlation model, phase grouping, open sub-page
   vocabulary, mandatory hub key line (R1–R15, N1–N4), edge cases, decisions log
-- [Architecture](issue-065/ARCH-wiki-archive-structure) — anchor-first resolution design, module boundaries, task
+- [Architecture](issue-065-ARCH-wiki-archive-structure) — anchor-first resolution design, module boundaries, task
   breakdown (T1 spec → T2 skill → T3 indexes + doc consistency)
-- [Review](issue-065/CODE-REVIEW-PR-64) — code review of PR #64: ✅ approve, all 19 REQs and 31 task-checklist
+- [Review](issue-065-CODE-REVIEW-PR-64) — code review of PR #64: ✅ approve, all 19 REQs and 31 task-checklist
   items independently verified, three documentation findings fixed in follow-up commits
 
 ## Outcome
