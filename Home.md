@@ -28,3 +28,4 @@ land under Unphased.
 ## Phase 2 — Data engine ◐ in progress
 
 - [Issue-018 #P2-1 — Shared contracts](issue-018)
+- [Issue-019 #P2-2 — Transcript parser + dedupe](issue-019)
