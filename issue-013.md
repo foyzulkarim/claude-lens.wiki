@@ -9,11 +9,11 @@ everything in Phase 1+ builds on it.
 
 ## Docs
 
-- [Requirements](issue-013-REQ-scaffold-three-root-ts-package) — functional/non-functional requirements, edge cases,
+- [Requirements](REQ-scaffold-three-root-ts-package) — functional/non-functional requirements, edge cases,
   decisions log (Mode B gap-fill against architecture §1–§3, §12)
-- [Architecture](issue-013-ARCH-scaffold-three-root-ts-package) — tech choices, module boundaries, task breakdown (T1–T3),
+- [Architecture](ARCH-scaffold-three-root-ts-package) — tech choices, module boundaries, task breakdown (T1–T3),
   including the A2/A3 project-references resolution recorded during implementation
-- [Review](issue-013-CODE-REVIEW-BRANCH-feat-13-scaffold-three-root-ts-package) — code review of `feat/13/scaffold-three-root-ts-package`: ✅ approve,
+- [Review](CODE-REVIEW-BRANCH-feat-13-scaffold-three-root-ts-package) — code review of `feat/13/scaffold-three-root-ts-package`: ✅ approve,
   four Low findings, none blocking
 
 ## Outcome

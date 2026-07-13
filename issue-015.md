@@ -10,7 +10,7 @@ version by decision; CI reads the pinned Node version via `actions/setup-node`'s
 
 ## Docs
 
-- [Review](issue-015-CODE-REVIEW-PR-61) — code review of PR #61: ✅ approve
+- [Review](CODE-REVIEW-PR-61) — code review of PR #61: ✅ approve
 
 ## Outcome
 

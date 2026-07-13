@@ -10,7 +10,7 @@ auto-increments if taken, prints the URL, opens the browser (`--no-open` suppres
 
 ## Docs
 
-- [Review](issue-014-CODE-REVIEW-PR-60) — code review of PR #60: ⚠️ approve with comments, 2 High findings
+- [Review](CODE-REVIEW-PR-60) — code review of PR #60: ⚠️ approve with comments, 2 High findings
   (incomplete `--port` range validation, missing `buildApp()` return type), several Medium/Low
 
 ## Outcome
