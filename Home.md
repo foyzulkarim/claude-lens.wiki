@@ -32,3 +32,5 @@ land under Unphased.
 - [Issue-020 #P2-3 — Discovery + polling](issue-020)
 - [Issue-021 #P2-4 — Tailer](issue-021)
 - [Issue-022 #P2-5 — Warm-start cache](issue-022)
+- [Issue-023 #P2-6 — Store + derivations](issue-023)
+- [Issue-024 #P2-7 — Boot & memory validation on real data](issue-024)
