@@ -7,7 +7,8 @@ Distribution mode (percentiles, histograms, pareto), `ma7` smoothing, and previo
 ## Artifacts
 
 - [Architecture](issue-026/ARCH-distributions-smoothing-compare.md) — tech choices, data models, module boundaries, change footprint, and the T1–T3 task breakdown (distribution math / series post-processing / engine wiring, each `tdd`/`test-after`-verified)
+- [Review](issue-026/REV-PR-76.md) — code review report: ⚠️ APPROVE WITH COMMENTS, no Critical/High findings
 
 ## Outcome
 
-Merged in PR #76 at 201/201 tests passing, `npm run verify` clean. Percentile/histogram/pareto tests verified against hand-computed known inputs; previous-period alignment tested across time-bucketed, non-time-bucketed, and month-grain bucket-count-mismatch cases (DST/month-boundary correctness, the acceptance criterion). Unblocks #P2-10.
+Merged in PR #76 at 201/201 tests passing, `npm run verify` clean. Percentile/histogram/pareto tests verified against hand-computed known inputs; previous-period alignment tested across time-bucketed, non-time-bucketed, and month-grain bucket-count-mismatch cases (DST/month-boundary correctness, the acceptance criterion). Review verdict was ⚠️ **APPROVE WITH COMMENTS** — no critical/high bugs, seven Medium findings all in test coverage (fractional/negative-input histogram cases, all-zero pareto population, a "no matching previous-period group" compare branch, hour/week/DST-transition compare grain coverage) plus a `MetricsQuery` type-looseness note (`compare`/`smoothing` type-check but silently no-op on `mode: "distribution"`) — none blocking, flagged as fast-follow-up work. Unblocks #P2-10.
