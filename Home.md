@@ -35,3 +35,4 @@ land under Unphased.
 - [Issue-023 #P2-6 — Store + derivations](issue-023)
 - [Issue-024 #P2-7 — Boot & memory validation on real data](issue-024)
 - [Issue-025 #P2-8 — Metrics engine: measures, dimensions, grain](issue-025)
+- [Issue-026 #P2-9 — Distributions + smoothing + compare](issue-026)
