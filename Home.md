@@ -37,3 +37,7 @@ land under Unphased.
 - [Issue-025 #P2-8 — Metrics engine: measures, dimensions, grain](issue-025)
 - [Issue-026 #P2-9 — Distributions + smoothing + compare](issue-026)
 - [Issue-027 #P2-10 — `POST /api/metrics` route](issue-027)
+
+## Phase 3 — Steel thread ◐ in progress
+
+- [Issue-028 #P3-1 — Fastify assembly + WS invalidation bus](issue-028)
