@@ -6,8 +6,8 @@ Distribution mode (percentiles, histograms, pareto), `ma7` smoothing, and previo
 
 ## Artifacts
 
-- [Architecture](issue-026/ARCH-distributions-smoothing-compare.md) — tech choices, data models, module boundaries, change footprint, and the T1–T3 task breakdown (distribution math / series post-processing / engine wiring, each `tdd`/`test-after`-verified)
-- [Review](issue-026/REV-PR-76.md) — code review report: ⚠️ APPROVE WITH COMMENTS, no Critical/High findings
+- [Architecture](ARCH-distributions-smoothing-compare) — tech choices, data models, module boundaries, change footprint, and the T1–T3 task breakdown (distribution math / series post-processing / engine wiring, each `tdd`/`test-after`-verified)
+- [Review](REV-PR-76) — code review report: ⚠️ APPROVE WITH COMMENTS, no Critical/High findings
 
 ## Outcome
 

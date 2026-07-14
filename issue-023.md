@@ -6,7 +6,7 @@ The in-memory columnar store plus turn/session derivations and debounced per-ses
 
 ## Artifacts
 
-- [CODE-REVIEW-PR-74.md](issue-023/CODE-REVIEW-PR-74.md) — Code review report (shared with #P2-7 — one PR covered both tasks)
+- [CODE-REVIEW-PR-74.md](CODE-REVIEW-PR-74) — Code review report (shared with #P2-7 — one PR covered both tasks)
 
 ## Outcome
 

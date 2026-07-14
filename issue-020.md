@@ -6,8 +6,8 @@ File discovery (fast-glob + T/C/B/L filename classification) and the two-speed p
 
 ## Artifacts
 
-- [ARCH-discovery-polling.md](issue-020/ARCH-discovery-polling.md) — Architecture and design decisions
-- [CODE-REVIEW-PR-71.md](issue-020/CODE-REVIEW-PR-71.md) — Code review report
+- [ARCH-discovery-polling.md](ARCH-discovery-polling) — Architecture and design decisions
+- [CODE-REVIEW-PR-71.md](CODE-REVIEW-PR-71) — Code review report
 
 ## Outcome
 

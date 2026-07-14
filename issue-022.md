@@ -6,8 +6,8 @@ Warm-start cache of parsed compact records keyed on `(path,size,mtime)`, so unch
 
 ## Artifacts
 
-- [ARCH-warm-start-cache.md](issue-022/ARCH-warm-start-cache.md) — Architecture and design decisions
-- [CODE-REVIEW-PR-73.md](issue-022/CODE-REVIEW-PR-73.md) — Code review report
+- [ARCH-warm-start-cache.md](ARCH-warm-start-cache) — Architecture and design decisions
+- [CODE-REVIEW-PR-73.md](CODE-REVIEW-PR-73) — Code review report
 
 ## Outcome
 

@@ -6,7 +6,7 @@ Checkpoint task: assembled the Phase 2 modules (discovery → poller → tailer 
 
 ## Artifacts
 
-- [CODE-REVIEW-PR-74.md](issue-024/CODE-REVIEW-PR-74.md) — Code review report (shared with #P2-6 — one PR covered both tasks)
+- [CODE-REVIEW-PR-74.md](CODE-REVIEW-PR-74) — Code review report (shared with #P2-6 — one PR covered both tasks)
 
 ## Benchmark result
 

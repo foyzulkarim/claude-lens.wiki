@@ -6,8 +6,8 @@ The core `metrics(query) → Series[]` engine — every measure × dimension × 
 
 ## Artifacts
 
-- [Architecture](issue-025/ARCH-metrics-engine.md) — tech choices, data models, module boundaries, change footprint, and the T1–T4 task breakdown (grain / dimensions / measures / engine, each `tdd`-verified)
-- [Review](issue-025/CODE-REVIEW-PR-75.md) — code review report: initial ❌ FAIL (2 High findings), resolved same-day
+- [Architecture](ARCH-metrics-engine) — tech choices, data models, module boundaries, change footprint, and the T1–T4 task breakdown (grain / dimensions / measures / engine, each `tdd`-verified)
+- [Review](CODE-REVIEW-PR-75) — code review report: initial ❌ FAIL (2 High findings), resolved same-day
 
 ## Outcome
 

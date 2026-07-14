@@ -6,8 +6,8 @@ Byte-offset incremental tailer: reads only appended bytes on growth, never consu
 
 ## Artifacts
 
-- [ARCH-tailer.md](issue-021/ARCH-tailer.md) — Architecture and design decisions
-- [CODE-REVIEW-PR-72.md](issue-021/CODE-REVIEW-PR-72.md) — Code review report
+- [ARCH-tailer.md](ARCH-tailer) — Architecture and design decisions
+- [CODE-REVIEW-PR-72.md](CODE-REVIEW-PR-72) — Code review report
 
 ## Outcome
 
