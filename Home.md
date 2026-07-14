@@ -25,7 +25,7 @@ land under Unphased.
 - [Issue-017 #P1-5 — Linting + formatting](issue-017)
 - [Issue-066 #P1-6 — Wiki-archive maintenance: backfill issue-013 PR(s) field; archive #8/#18](issue-066)
 
-## Phase 2 — Data engine ◐ in progress
+## Phase 2 — Data engine ✓ done
 
 - [Issue-018 #P2-1 — Shared contracts](issue-018)
 - [Issue-019 #P2-2 — Transcript parser + dedupe](issue-019)
@@ -36,3 +36,4 @@ land under Unphased.
 - [Issue-024 #P2-7 — Boot & memory validation on real data](issue-024)
 - [Issue-025 #P2-8 — Metrics engine: measures, dimensions, grain](issue-025)
 - [Issue-026 #P2-9 — Distributions + smoothing + compare](issue-026)
+- [Issue-027 #P2-10 — `POST /api/metrics` route](issue-027)
