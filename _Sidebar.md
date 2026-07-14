@@ -26,3 +26,4 @@
 - [issue-022](issue-022)
 - [issue-023](issue-023)
 - [issue-024](issue-024)
+- [issue-025](issue-025)

@@ -34,3 +34,4 @@ land under Unphased.
 - [Issue-022 #P2-5 — Warm-start cache](issue-022)
 - [Issue-023 #P2-6 — Store + derivations](issue-023)
 - [Issue-024 #P2-7 — Boot & memory validation on real data](issue-024)
+- [Issue-025 #P2-8 — Metrics engine: measures, dimensions, grain](issue-025)
