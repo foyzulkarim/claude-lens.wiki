@@ -6,6 +6,7 @@ Assembled the Fastify app: static SPA serving, `/ws` upgrade, and the ingest→i
 
 ## Artifacts
 
+- [Architecture](ARCH-fastify-ws-invalidation) — the Broadcaster fan-out seam design (added retroactively during #29's archive pass; this doc existed in `specs/` but was missed by this issue's original archive)
 - [Review](CODE-REVIEW-PR-78) — code review report: verdict ⚠️ APPROVE WITH COMMENTS (one 🟠 High shutdown-path gap, two 🟡 Medium test gaps for socket lifecycle; no Critical or security findings — origin guard/CSWSH mitigation verified safe)
 
 ## Outcome

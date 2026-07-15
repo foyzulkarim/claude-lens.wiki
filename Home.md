@@ -41,3 +41,4 @@ land under Unphased.
 ## Phase 3 — Steel thread ◐ in progress
 
 - [Issue-028 #P3-1 — Fastify assembly + WS invalidation bus](issue-028)
+- [Issue-029 #P3-2 — React shell](issue-029)
