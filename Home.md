@@ -38,9 +38,10 @@ land under Unphased.
 - [Issue-026 #P2-9 — Distributions + smoothing + compare](issue-026)
 - [Issue-027 #P2-10 — `POST /api/metrics` route](issue-027)
 
-## Phase 3 — Steel thread ◐ in progress
+## Phase 3 — Steel thread ✓ done
 
 - [Issue-028 #P3-1 — Fastify assembly + WS invalidation bus](issue-028)
 - [Issue-029 #P3-2 — React shell](issue-029)
 - [Issue-030 #P3-3 — Global filter bar + URL sync](issue-030)
 - [Issue-031 #P3-4 — Chart layer + one live chart](issue-031)
+- [Issue-032 #P3-5 — Cypress setup + steel-thread smoke spec](issue-032)

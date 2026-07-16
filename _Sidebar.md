@@ -35,3 +35,4 @@
 - [issue-029](issue-029)
 - [issue-030](issue-030)
 - [issue-031](issue-031)
+- [issue-032](issue-032)
