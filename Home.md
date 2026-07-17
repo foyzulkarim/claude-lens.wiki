@@ -45,3 +45,7 @@ land under Unphased.
 - [Issue-030 #P3-3 — Global filter bar + URL sync](issue-030)
 - [Issue-031 #P3-4 — Chart layer + one live chart](issue-031)
 - [Issue-032 #P3-5 — Cypress setup + steel-thread smoke spec](issue-032)
+
+## Unphased
+
+- [Issue-085 — chore: parallel worktree execution infrastructure](issue-085)
