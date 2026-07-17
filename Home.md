@@ -46,6 +46,10 @@ land under Unphased.
 - [Issue-031 #P3-4 — Chart layer + one live chart](issue-031)
 - [Issue-032 #P3-5 — Cypress setup + steel-thread smoke spec](issue-032)
 
+## Phase 4 — Pages & features ◐ in progress
+
+- [Issue-033 #P4-1 — Shared dashboard primitives](issue-033)
+
 ## Unphased
 
 - [Issue-085 — chore: parallel worktree execution infrastructure](issue-085)
