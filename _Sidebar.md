@@ -39,6 +39,7 @@
 
 ### Phase 4 — Pages & features
 - [issue-033](issue-033)
+- [issue-084](issue-084)
 
 ### Unphased
 - [issue-085](issue-085)
