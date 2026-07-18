@@ -51,6 +51,7 @@ land under Unphased.
 - [Issue-033 #P4-1 — Shared dashboard primitives](issue-033)
 - [Issue-034 #P4-2 — Dashboard page](issue-034)
 - [Issue-036 #P4-4 — Sessions page](issue-036)
+- [Issue-037 #P4-5 — Session Detail page](issue-037)
 - [Issue-084 #P4-19 — Accessible time-series charts](issue-084)
 
 ## Unphased
