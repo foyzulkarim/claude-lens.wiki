@@ -49,6 +49,7 @@ land under Unphased.
 ## Phase 4 — Pages & features ◐ in progress
 
 - [Issue-033 #P4-1 — Shared dashboard primitives](issue-033)
+- [Issue-034 #P4-2 — Dashboard page](issue-034)
 - [Issue-084 #P4-19 — Accessible time-series charts](issue-084)
 
 ## Unphased
