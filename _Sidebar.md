@@ -47,6 +47,7 @@
 - [issue-041](issue-041)
 - [issue-042](issue-042)
 - [issue-043](issue-043)
+- [issue-049](issue-049)
 - [issue-084](issue-084)
 
 ### Unphased
