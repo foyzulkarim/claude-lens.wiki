@@ -60,3 +60,4 @@ land under Unphased.
 ## Unphased
 
 - [Issue-085 — chore: parallel worktree execution infrastructure](issue-085)
+- [Issue-098 #P4-20 — Dashboard live-update flicker fix (ad-hoc)](issue-098)
