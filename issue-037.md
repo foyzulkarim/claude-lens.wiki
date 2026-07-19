@@ -17,6 +17,7 @@ exposure.
 - [Review](CODE-REVIEW-PR-37) — pipeline review of PR #37/#92: ❌ FAIL on 5 High findings (query-string
   dropped on turn drill-down, incomplete response validator, dead computation in the projector,
   untested sidechain-merge path, keyboard/screen-reader-inaccessible compaction markers)
+- [Review follow-up](TODO-PR-37) — fix checklist tracking each review finding to resolution
 
 ## Outcome
 

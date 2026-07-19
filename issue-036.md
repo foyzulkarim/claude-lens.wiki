@@ -15,6 +15,8 @@ independently later.
 - [Review](CODE-REVIEW-PR-93) — pipeline review of PR #93: ❌ FAIL — two verified production bugs
   (histogram ignores active filters; "tokens × turns" scatter preset 400s), missing unit coverage
   on `SessionBrowser`/`SessionCompare`, and accessibility gaps on the histogram/scatter sections
+- [Review follow-up](TODO-PR-93) — fix checklist; notes the accessibility/test-coverage items as
+  still open, matching the Outcome section below
 
 ## Outcome
 

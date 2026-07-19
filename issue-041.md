@@ -13,6 +13,7 @@ histogram/trend, input composition, busts net panel, TTL bucket mix, baseline we
 - [Review](CODE-REVIEW-PR-91) — code review of PR #91: ❌ initial FAIL (Storybook state matrix
   missing, section-level error isolation not wired, `pricingComplete` scoping bug, keyboard-
   unreachable chart drill-down), addressed before merge
+- [Review follow-up](TODO) — fix checklist tracking each review finding to resolution
 
 ## Outcome
 
