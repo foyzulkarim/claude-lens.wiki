@@ -52,6 +52,7 @@ land under Unphased.
 - [Issue-034 #P4-2 — Dashboard page](issue-034)
 - [Issue-036 #P4-4 — Sessions page](issue-036)
 - [Issue-037 #P4-5 — Session Detail page](issue-037)
+- [Issue-039 #P4-7 — Projects page](issue-039)
 - [Issue-040 #P4-8 — Models page](issue-040)
 - [Issue-041 #P4-9 — Cache Lab page](issue-041)
 - [Issue-042 #P4-10 — Trends, Calendar & Budget page](issue-042)
