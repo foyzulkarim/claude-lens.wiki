@@ -56,6 +56,7 @@ land under Unphased.
 - [Issue-040 #P4-8 — Models page](issue-040)
 - [Issue-041 #P4-9 — Cache Lab page](issue-041)
 - [Issue-042 #P4-10 — Trends, Calendar & Budget page](issue-042)
+- [Issue-043 #P4-11 — Gates engine](issue-043)
 - [Issue-084 #P4-19 — Accessible time-series charts](issue-084)
 
 ## Unphased
