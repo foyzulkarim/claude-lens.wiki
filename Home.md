@@ -65,4 +65,5 @@ land under Unphased.
 ## Unphased
 
 - [Issue-085 — chore: parallel worktree execution infrastructure](issue-085)
+- [Issue-094 — bug: ECharts legend silently dropped in shared Chart wrapper](issue-094)
 - [Issue-098 #P4-20 — Dashboard live-update flicker fix (ad-hoc)](issue-098)
