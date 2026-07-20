@@ -59,6 +59,7 @@ land under Unphased.
 - [Issue-041 #P4-9 — Cache Lab page](issue-041)
 - [Issue-042 #P4-10 — Trends, Calendar & Budget page](issue-042)
 - [Issue-043 #P4-11 — Gates engine](issue-043)
+- [Issue-044 #P4-12 — Report Card UI + gate feeds](issue-044)
 - [Issue-047 #P4-15 — Settings page + config/local-store](issue-047)
 - [Issue-048 #P4-16 — Explore page](issue-048)
 - [Issue-049 #P4-17 — Export](issue-049)
