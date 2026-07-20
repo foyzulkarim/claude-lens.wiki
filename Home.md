@@ -60,6 +60,7 @@ land under Unphased.
 - [Issue-042 #P4-10 — Trends, Calendar & Budget page](issue-042)
 - [Issue-043 #P4-11 — Gates engine](issue-043)
 - [Issue-047 #P4-15 — Settings page + config/local-store](issue-047)
+- [Issue-048 #P4-16 — Explore page](issue-048)
 - [Issue-049 #P4-17 — Export](issue-049)
 - [Issue-084 #P4-19 — Accessible time-series charts](issue-084)
 
