@@ -40,6 +40,7 @@
 ### Phase 4 — Pages & features
 - [issue-033](issue-033)
 - [issue-034](issue-034)
+- [issue-035](issue-035)
 - [issue-036](issue-036)
 - [issue-037](issue-037)
 - [issue-038](issue-038)
