@@ -50,6 +50,7 @@
 - [issue-042](issue-042)
 - [issue-043](issue-043)
 - [issue-044](issue-044)
+- [issue-045](issue-045)
 - [issue-047](issue-047)
 - [issue-048](issue-048)
 - [issue-049](issue-049)
