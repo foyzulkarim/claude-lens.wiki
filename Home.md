@@ -74,3 +74,4 @@ land under Unphased.
 - [Issue-098 #P4-20 — Dashboard live-update flicker fix (ad-hoc)](issue-098)
 - [Issue-112 #P4-21 — Producer side of the premium cost-capture tier (ad-hoc)](issue-112)
 - [Issue-112 — feat: ship producer side of premium cost-capture tier](issue-112)
+- [Issue-113 — bug: Sessions page - Prompt search index failed to build](issue-113)
