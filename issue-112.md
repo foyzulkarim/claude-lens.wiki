@@ -1,6 +1,6 @@
 # Issue #112 — feat: ship producer side of premium cost-capture tier
 
-**Plan task:** — (unphased) · **Phase:** — (unphased) · **PR(s):** #115 · **Closed:** 2026-07-23 · [GitHub issue #112](https://github.com/foyzulkarim/claude-lens/issues/112)
+**Plan task:** #P4-21 · **Phase:** — (unphased, ad-hoc) · **PR(s):** #115 · **Closed:** 2026-07-23 · [GitHub issue #112](https://github.com/foyzulkarim/claude-lens/issues/112)
 
 Phase 4 built the premium cost-capture tier parser-first (`server/ingest/parse-premium.ts` and Data
 Health reconciliation read three sidecar formats — C `<uuid>.cost.jsonl`, B
@@ -11,8 +11,9 @@ capture scripts (`cost-logger.cjs`, `turn-logger.cjs`, `statusline-wrapper.cjs`,
 `statusline-command.cjs`, plus supporting helpers) into a new top-level `capture/` directory, adds an
 idempotent `install.sh` that merges statusline + Stop-hook wiring into `~/.claude/settings.json`
 without clobbering existing config, and repoints the setup guide at real paths — closing the tier
-system end-to-end so the 🟡→🟢 upgrade is reproducible by a user. Explicitly filed as a standalone
-enhancement, not a plan task.
+system end-to-end so the 🟡→🟢 upgrade is reproducible by a user. Filed and closed as an explicitly
+unphased standalone enhancement, then promoted to #P4-21 (same pattern as #P4-20/#98) since its scope
+completes #P4-13's premium tier end-to-end.
 
 ## Docs
 
