@@ -55,12 +55,21 @@
 - [issue-047](issue-047)
 - [issue-048](issue-048)
 - [issue-049](issue-049)
+- [issue-050](issue-050)
 - [issue-084](issue-084)
+
+### Phase 5 — Finalize & publish
+- [issue-051](issue-051)
+- [issue-052](issue-052)
+- [issue-053](issue-053)
+- [issue-054](issue-054)
 
 ### Unphased
 - [issue-085](issue-085)
+- [issue-090](issue-090)
 - [issue-094](issue-094)
 - [issue-098](issue-098)
 - [issue-112](issue-112)
 - [issue-113](issue-113)
 - [issue-118](issue-118)
+- [issue-119](issue-119)

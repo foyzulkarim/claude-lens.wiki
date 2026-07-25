@@ -65,13 +65,23 @@ land under Unphased.
 - [Issue-047 #P4-15 — Settings page + config/local-store](issue-047)
 - [Issue-048 #P4-16 — Explore page](issue-048)
 - [Issue-049 #P4-17 — Export](issue-049)
+- [Issue-050 #P4-18 — Cross-page E2E flows (Cypress)](issue-050)
 - [Issue-084 #P4-19 — Accessible time-series charts](issue-084)
+
+## Phase 5 — Finalize & publish ◐ in progress
+
+- [Issue-051 #P5-1 — Performance pass](issue-051)
+- [Issue-052 #P5-2 — Package hygiene + npx cold-start](issue-052)
+- [Issue-053 #P5-3 — Docs](issue-053)
+- [Issue-054 #P5-4 — Publish v0.1.0](issue-054)
 
 ## Unphased
 
 - [Issue-085 — chore: parallel worktree execution infrastructure](issue-085)
+- [Issue-090 — bug: replace placeholder model context-window limits with verified values](issue-090)
 - [Issue-094 — bug: ECharts legend silently dropped in shared Chart wrapper](issue-094)
 - [Issue-098 #P4-20 — Dashboard live-update flicker fix (ad-hoc)](issue-098)
 - [Issue-112 #P4-21 — Producer side of the premium cost-capture tier (ad-hoc)](issue-112)
 - [Issue-113 — bug: Sessions page - Prompt search index failed to build](issue-113)
 - [Issue-118 — bug: wide-range /api/metrics queries pin the event loop for 15–90s](issue-118)
+- [Issue-119 — feat: per-query instrumentation for /api/metrics (slow-query logs, Server-Timing, event-loop lag)](issue-119)
