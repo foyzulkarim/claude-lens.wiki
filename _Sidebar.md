@@ -73,3 +73,4 @@
 - [issue-113](issue-113)
 - [issue-118](issue-118)
 - [issue-119](issue-119)
+- [issue-122](issue-122)

@@ -85,3 +85,4 @@ land under Unphased.
 - [Issue-113 — bug: Sessions page - Prompt search index failed to build](issue-113)
 - [Issue-118 — bug: wide-range /api/metrics queries pin the event loop for 15–90s](issue-118)
 - [Issue-119 — feat: per-query instrumentation for /api/metrics (slow-query logs, Server-Timing, event-loop lag)](issue-119)
+- [Issue-122 — bug: Dashboard tokens-mode chart contradicts the Total-tokens tile (plots uncached input only)](issue-122)
