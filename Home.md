@@ -91,3 +91,4 @@ land under Unphased.
 - [Issue-119 — feat: per-query instrumentation for /api/metrics (slow-query logs, Server-Timing, event-loop lag)](issue-119)
 - [Issue-122 — bug: Dashboard tokens-mode chart contradicts the Total-tokens tile (plots uncached input only)](issue-122)
 - [Issue-124 — feat: cache scorecard — per-session hygiene grade + Biggest Lever dashboard card](issue-124)
+- [Issue-126 — feat: explain Report Card / Cache Scorecard jargon via info modals](issue-126)
