@@ -64,6 +64,9 @@
 - [issue-053](issue-053)
 - [issue-054](issue-054)
 
+### Phase 6 — Comprehension, differentiation & distribution
+- [issue-129](issue-129)
+
 ### Unphased
 - [issue-085](issue-085)
 - [issue-090](issue-090)

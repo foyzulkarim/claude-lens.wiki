@@ -75,6 +75,10 @@ land under Unphased.
 - [Issue-053 #P5-3 — Docs](issue-053)
 - [Issue-054 #P5-4 — Publish v0.1.0](issue-054)
 
+## Phase 6 — Comprehension, differentiation & distribution ◐ in progress
+
+- [Issue-129 #P6-1 — Release cut with premium-tier C/B/L parsers (#109)](issue-129)
+
 ## Unphased
 
 - [Issue-085 — chore: parallel worktree execution infrastructure](issue-085)
