@@ -20,10 +20,10 @@ metrics invalidation without adding storage, dependencies, or a WebSocket messag
 
 | ID | Inferred Requirement | Source |
 |---|---|---|
-| R1 | Render every Cache Lab section in the binding page table; use the HTML mockup only as the visual reference. | `specs/claude-lens-pages.md` §7; issue #41 |
+| R1 | Render every Cache Lab section in the binding page table; use the HTML mockup only as the visual reference. | `docs/claude-lens-pages.md` §7; issue #41 |
 | R2 | Show fleet cache totals, input composition, hit-rate trend, and per-session hit-rate distribution from transcript data. | Page spec §7 |
 | R3 | Show saved cost, uncached counterfactual, bust loss, net cache benefit, and net-negative sessions using the runtime pricing table. | Page spec §7; issue #41 |
-| R4 | Build the K2 cache-write cause classifier as a reusable, fixture-tested server module, then add TTL-lapse attribution for Cache Lab. | `specs/gates.md` K2; issue #41 |
+| R4 | Build the K2 cache-write cause classifier as a reusable, fixture-tested server module, then add TTL-lapse attribution for Cache Lab. | `docs/gates.md` K2; issue #41 |
 | R5 | Show 5m/1h TTL mix and a baseline-weight trend based on the first cache write of each session. | Page spec §7 |
 | R6 | Show a cause-labeled invalidation gallery with turn navigation and invalidation cost by cause over time. | Page spec §7; mockup |
 | R7 | Show transcript-only token-estimated context growth now, while leaving the premium observed upgrade to #P4-13. | Page spec §7; plan #P4-13 |
@@ -1147,7 +1147,7 @@ against the settled Cache Lab mockup plus spec-only additions.
   total counts and never imply completeness _(verifies N3)_
 - **Estimated context** — expected: context curves are marked token-estimated, show the supplied
   main-chain sessions, and are not locked behind premium capture _(verifies R7)_
-- **Binding page composition** — expected: every `specs/claude-lens-pages.md` `7 section renders in
+- **Binding page composition** — expected: every `docs/claude-lens-pages.md` `7 section renders in
   the approved hierarchy, including baseline weight absent from the mockup _(verifies R1)_
 - **Section failure isolation** — expected: loading/error/empty state in one section leaves unrelated
   sections mounted and usable _(verifies A11 and ARCH endpoint-outage stress-test)_

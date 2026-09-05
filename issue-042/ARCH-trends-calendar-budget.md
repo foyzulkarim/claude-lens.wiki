@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-19
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** `specs/claude-lens-plan.md` #P4-10 · `specs/claude-lens-pages.md` §8 · `specs/context/42.md` · issue #42
+> **Requirements source:** `docs/claude-lens-plan.md` #P4-10 · `docs/claude-lens-pages.md` §8 · `specs/context/42.md` · issue #42
 > **Type:** feature (brownfield — new page composed almost entirely from existing engine/chart-layer capabilities)
 
 ## Architecture Summary

@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-19
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Plan task #P4-7 / GitHub issue #39 (`specs/issues/P4-7-projects-page.md` + `specs/context/39.md`); section contract from `specs/claude-lens-pages.md` §5; visual reference `specs/pages/projects.html` (binding over mockup per CLAUDE.md / Phase 4 standing rule)
+> **Requirements source:** Plan task #P4-7 / GitHub issue #39 (`specs/issues/P4-7-projects-page.md` + `specs/context/39.md`); section contract from `docs/claude-lens-pages.md` §5; visual reference `specs/pages/projects.html` (binding over mockup per CLAUDE.md / Phase 4 standing rule)
 > **Type:** feature
 
 ## Architecture Summary
@@ -15,7 +15,7 @@ This issue references the spec table directly — no REQ interview was run. Infe
 
 | ID   | Inferred Requirement                                                                                                                                                          | Source                                              |
 |------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
-| IR-1 | Page MUST satisfy the five `specs/claude-lens-pages.md` §5 rows: stacked-area composition (🟢), WoW project growth (🟢), efficiency table incl. gate pass stub (🟢), per-branch breakdown (🟢), Project → sessions drill (🟢) | spec table §5                                        |
+| IR-1 | Page MUST satisfy the five `docs/claude-lens-pages.md` §5 rows: stacked-area composition (🟢), WoW project growth (🟢), efficiency table incl. gate pass stub (🟢), per-branch breakdown (🟢), Project → sessions drill (🟢) | spec table §5                                        |
 | IR-2 | Page MUST match `specs/pages/projects.html` per Phase 4 standing rule 3, with the spec-vs-mockup resolution rule (the spec adds gate pass column not in mockup, omits the page-wide $ computed badge stub) | standing rule 3                                      |
 | IR-3 | Page MUST stay within the existing `POST /api/metrics` query surface (no new server route) per architecture §3 module-boundary rule and the team's `metrics-engine-covers-curated-pages` decision | architecture §3 + memory note                       |
 | IR-4 | Page MUST live-update on transcript appends without reload, via the existing per-session `session-updated` → `qk.prefixes.metrics` invalidation bus (architecture §7)            | architecture §7                                      |

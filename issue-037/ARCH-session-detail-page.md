@@ -19,13 +19,13 @@ through pure page-local sections using the established Chart, DataTable, tier, a
 
 | ID | Inferred Requirement | Source |
 |---|---|---|
-| R1 | Replace the Session Detail stub with the header, cumulative timeline, per-turn bars, turn table, turn-vs-history distribution, cache strip, tool mix/timeline, prompt list, workflow funnel, token funnel, and context composition. | `specs/issues/P4-5-session-detail-page.md`; `specs/claude-lens-pages.md` §3 |
-| R2 | Exclude Report Card from this issue; its UI lands in #P4-12. | Issue #37 scope; `specs/claude-lens-plan.md` #P4-5/#P4-12 |
-| R3 | Add a typed `GET /api/sessions/:id` resource and keep the page live during active sessions through the existing WebSocket invalidation bus. | Issue #37 acceptance criteria; `specs/claude-lens-architecture.md` §§7, 9, 11 |
+| R1 | Replace the Session Detail stub with the header, cumulative timeline, per-turn bars, turn table, turn-vs-history distribution, cache strip, tool mix/timeline, prompt list, workflow funnel, token funnel, and context composition. | `specs/issues/P4-5-session-detail-page.md`; `docs/claude-lens-pages.md` §3 |
+| R2 | Exclude Report Card from this issue; its UI lands in #P4-12. | Issue #37 scope; `docs/claude-lens-plan.md` #P4-5/#P4-12 |
+| R3 | Add a typed `GET /api/sessions/:id` resource and keep the page live during active sessions through the existing WebSocket invalidation bus. | Issue #37 acceptance criteria; `docs/claude-lens-architecture.md` §§7, 9, 11 |
 | R4 | Treat the pages-spec table as binding over the mockup, including the mockup-missing Tool Mix panel and Tool Timeline. | Phase 4 standing rule 2; issue #37 page contract |
-| R5 | Preserve transcript/premium tier truthfulness: computed and estimated values render now, while premium-only values remain unavailable until #P4-13 supplies them. | `specs/claude-lens-pages.md` data-source legend and §3 |
+| R5 | Preserve transcript/premium tier truthfulness: computed and estimated values render now, while premium-only values remain unavailable until #P4-13 supplies them. | `docs/claude-lens-pages.md` data-source legend and §3 |
 | R6 | Use logical user turns for display and navigation, with sidechain work represented as a segment of its parent prompt turn. | Per-turn stacked main/sidechain requirement; core derivation rule that turns group by `promptId` |
-| R7 | Preserve compact-store memory discipline and the route/store boundary; routes must not reread transcript files or retain raw tool-result bodies. | `CLAUDE.md`; `specs/claude-lens-architecture.md` §§3, 5, 6 |
+| R7 | Preserve compact-store memory discipline and the route/store boundary; routes must not reread transcript files or retain raw tool-result bodies. | `CLAUDE.md`; `docs/claude-lens-architecture.md` §§3, 5, 6 |
 | R8 | Supply component-state Storybook coverage, a fixture-backed Cypress smoke with a drill journey, and a page structure suitable for manual visual sign-off against the mockup. | Issue #37 definition of done; Phase 4 standing rules |
 
 ## High-Level Structure
@@ -352,7 +352,7 @@ _The concrete answer to "where does this land in the codebase?" — produced dur
 | Path | Reason |
 |---|---|
 | `client/src/pages/SessionDetail.tsx` placeholder body | Replaced in place by the real page query shell; the file remains. |
-| Client route `/turns/:id` | Replaced by `/session/:sessionId/turn/:turnNumber`, the evidence-link shape settled in `specs/gates.md`; search found no current producer. |
+| Client route `/turns/:id` | Replaced by `/session/:sessionId/turn/:turnNumber`, the evidence-link shape settled in `docs/gates.md`; search found no current producer. |
 
 ### Touched but not changed (silent-regression hotspots)
 
@@ -1503,4 +1503,4 @@ closure bookkeeping.
 - `client/src/charts/Chart.tsx` and `client/src/components/DataTable.tsx`
 - `client/src/pages/dashboard/RecentSessionCard.tsx` and
   `client/src/pages/dashboard/AnomalyFeed.tsx`
-- `specs/claude-lens-plan.md` (checkbox flips after issue closure, not during implementation)
+- `docs/claude-lens-plan.md` (checkbox flips after issue closure, not during implementation)

@@ -8,7 +8,7 @@
 
 ## Architecture Summary
 
-Three premium capture files (C = `<uuid>.cost.jsonl`, B = `<uuid>.turn-boundaries.jsonl`, L = `cost-log.jsonl`) are discovered alongside transcripts, parsed defensively (malformed → counter, never throw), reconciled into per-call / per-turn / per-session observed annotations on copies of transcript-derived structures, and exposed through `TierFlags` so the 🟡 estimated → 🟢 observed flip propagates uniformly to Session Detail (`specs/claude-lens-pages.md §3`), Sessions (`specs/claude-lens-pages.md §2`), Turn Inspector (`specs/claude-lens-pages.md §4`), Models (`specs/claude-lens-pages.md §6`), and Cache Lab (`specs/claude-lens-pages.md §7`). Storybook carries the fleet-aggregate upgrade states the Cypress double-run can't deterministically reproduce.
+Three premium capture files (C = `<uuid>.cost.jsonl`, B = `<uuid>.turn-boundaries.jsonl`, L = `cost-log.jsonl`) are discovered alongside transcripts, parsed defensively (malformed → counter, never throw), reconciled into per-call / per-turn / per-session observed annotations on copies of transcript-derived structures, and exposed through `TierFlags` so the 🟡 estimated → 🟢 observed flip propagates uniformly to Session Detail (`docs/claude-lens-pages.md §3`), Sessions (`docs/claude-lens-pages.md §2`), Turn Inspector (`docs/claude-lens-pages.md §4`), Models (`docs/claude-lens-pages.md §6`), and Cache Lab (`docs/claude-lens-pages.md §7`). Storybook carries the fleet-aggregate upgrade states the Cypress double-run can't deterministically reproduce.
 
 ## High-Level Structure
 
@@ -67,7 +67,7 @@ Three premium capture files (C = `<uuid>.cost.jsonl`, B = `<uuid>.turn-boundarie
 - **Defensive coercion** — `toStr` / `toNum` / `toOptionalNum` mirror `parse-transcript.ts`; required strings yield `""`, numbers yield `0`.
 - **Malformed counting, never throwing** — shared with transcript parser; counters surface on Data Health (#P4-14).
 - **Pure reconciliation** — `reconcilePremium` reads no store state; the store is the sole caller. Matches the project's "derived state in pure functions, store orchestrates" idiom.
-- **`specs/claude-lens-architecture.md §4` tier semantics** — 🟢 observed / 🟡 estimated / 🔴 unavailable. The reconciliation produces `*Observed` fields rather than mutating base types, so the tier status is a derived predicate (`costObserved !== undefined`) rather than a stored flag.
+- **`docs/claude-lens-architecture.md §4` tier semantics** — 🟢 observed / 🟡 estimated / 🔴 unavailable. The reconciliation produces `*Observed` fields rather than mutating base types, so the tier status is a derived predicate (`costObserved !== undefined`) rather than a stored flag.
 
 ## Data Models
 
@@ -143,10 +143,10 @@ Carries the per-session upgrade state surfaced through every contract. Reconcile
 | `server/store/reconcile-premium.ts`         | Pure annotation of transcript-derived structures                      |
 | `server/store/store.ts`                     | Orchestrates parse → reconcile → derive (sole `reconcilePremium` caller) |
 | `server/ingest/discovery.ts`                | Locates C/B/L files (already shipped in #P2-3, unchanged here)        |
-| `server/routes/sessions.ts`                 | Sessions page API (`specs/claude-lens-pages.md §2`)                   |
-| `server/session-detail/*`                   | Session Detail page (`specs/claude-lens-pages.md §3`)                 |
-| `server/turn-inspector/*`                   | Turn Inspector page (`specs/claude-lens-pages.md §4`)                 |
-| `server/metrics/*`                          | Models (`specs/claude-lens-pages.md §6`) and Cache Lab (`specs/claude-lens-pages.md §7`) |
+| `server/routes/sessions.ts`                 | Sessions page API (`docs/claude-lens-pages.md §2`)                   |
+| `server/session-detail/*`                   | Session Detail page (`docs/claude-lens-pages.md §3`)                 |
+| `server/turn-inspector/*`                   | Turn Inspector page (`docs/claude-lens-pages.md §4`)                 |
+| `server/metrics/*`                          | Models (`docs/claude-lens-pages.md §6`) and Cache Lab (`docs/claude-lens-pages.md §7`) |
 | `client/src/components/TierBadge*`          | Render tier (🟢/🟡/🔴)                                                  |
 
 ## Change Footprint
@@ -310,6 +310,6 @@ _Run: `/generate-tasks from: specs/architecture/ARCH-45.md`_
 ## Cross-references
 
 - Requirements and task provenance: [`specs/context/45.md`](../context/45.md) for GitHub issue #45 / #P4-13.
-- Owning plan task: [`specs/claude-lens-plan.md`](../claude-lens-plan.md) `#P4-13`.
-- Tier semantics and the C/B/L input contract: [`specs/claude-lens-architecture.md`](../claude-lens-architecture.md) §4.
-- Binding page tables: [`specs/claude-lens-pages.md`](../claude-lens-pages.md) §§2–7.
+- Owning plan task: [`docs/claude-lens-plan.md`](../claude-lens-plan.md) `#P4-13`.
+- Tier semantics and the C/B/L input contract: [`docs/claude-lens-architecture.md`](../claude-lens-architecture.md) §4.
+- Binding page tables: [`docs/claude-lens-pages.md`](../claude-lens-pages.md) §§2–7.

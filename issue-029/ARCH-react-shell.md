@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-14
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Plan task #P3-2 — `specs/claude-lens-plan.md` (Phase 3); authoritative specs `specs/claude-lens-architecture.md` §7 (WS invalidation bus), §11 (frontend architecture); `specs/claude-lens-pages.md` (the 11-page map). Issue #29 / `specs/issues/P3-2-react-shell.md`.
+> **Requirements source:** Plan task #P3-2 — `docs/claude-lens-plan.md` (Phase 3); authoritative specs `docs/claude-lens-architecture.md` §7 (WS invalidation bus), §11 (frontend architecture); `docs/claude-lens-pages.md` (the 11-page map). Issue #29 / `specs/issues/P3-2-react-shell.md`.
 > **Type:** feature (greenfield client, constrained by existing server/shared contracts)
 
 ## Architecture Summary

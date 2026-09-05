@@ -11,7 +11,7 @@
 | **Tech Stack** | TypeScript strict ESM, Node.js, fast-glob, tsx. Server: Fastify (untouched). Client: React+Vite (untouched). Lint/format: Biome. Tests: Vitest. |
 | **Checks Run** | code-quality, typescript-strictness, async-patterns, performance |
 | **Checks Skipped** | task-completion (general mode), error-handling (mirrors `discover` posture), documentation (JSDoc present, PR body comprehensive), test-coverage (out of scope per plan), security / config-dependencies / migration / react-patterns / express-patterns / database-patterns / accessibility (no surface area) |
-| **Files Changed** | 2 (`server/ingest/benchmark.ts`, `specs/claude-lens-plan.md`) |
+| **Files Changed** | 2 (`server/ingest/benchmark.ts`, `docs/claude-lens-plan.md`) |
 | **Lines Changed** | +78 / -10 (diff: 150 lines) |
 
 ## Review Process

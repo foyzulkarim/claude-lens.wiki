@@ -39,7 +39,7 @@ transcript calls ──(existing ingest → derive)──► Store.SessionState
         └──────────────── WS `session-updated` refetch by query-key prefix (R9) ───────────────┘
 ```
 
-**Added:** `server/scorecard/` engine + band resolver, `shared/scorecard-contract.ts`, `server/routes/scorecard.ts`, two client surfaces. **Modified:** store (cache + fleet accessor), threshold config, route registration, two page containers, query-key/WS wiring, `specs/gates.md`. **Replaced/deleted:** nothing.
+**Added:** `server/scorecard/` engine + band resolver, `shared/scorecard-contract.ts`, `server/routes/scorecard.ts`, two client surfaces. **Modified:** store (cache + fleet accessor), threshold config, route registration, two page containers, query-key/WS wiring, `docs/gates.md`. **Replaced/deleted:** nothing.
 
 ## Tech Choices
 
@@ -202,8 +202,8 @@ Rules: (1) the HTTP layer reads the store's cached core and never re-runs `compu
 | `client/src/pages/settings/ThresholdsPanel.tsx` | expose scorecard thresholds alongside gate thresholds; saving invalidates scorecard queries |
 | `client/src/pages/settings/PricingEditor.tsx` | on save (`:71`), also invalidate the scorecard query prefixes — today it invalidates only `qk.prefixes.config`, so scorecard dollar projections would otherwise stay stale after a rate edit (#2) |
 | `server/session-detail/projector.ts` | minimally replace CacheStrip's local cause heuristic with `classifyCacheWrite(...).baseCause` while preserving its existing base-cause-only wire shape; attribution remains exclusive to scorecard/Cache Lab |
-| `specs/gates.md` | record scorecard algorithm, thresholds, evidence contract (in-scope deliverable, domain owner) |
-| `specs/claude-lens-pages.md` | add the authoritative Session Detail scorecard section and Dashboard Biggest Lever card semantics |
+| `docs/gates.md` | record scorecard algorithm, thresholds, evidence contract (in-scope deliverable, domain owner) |
+| `docs/claude-lens-pages.md` | add the authoritative Session Detail scorecard section and Dashboard Biggest Lever card semantics |
 | `test/fixtures/README.md` | document the new synthetic scorecard fixture chronology and intentional edge cases |
 | `server/store/store.test.ts`, `server/session-detail/projector.test.ts`, `shared/settings-contract.test.ts`, `server/routes/config.test.ts` | regression coverage for cached cores, shared causes, and config validation/defaults |
 | `client/src/api/queryKeys.test.ts`, `client/src/ws.test.ts`, `client/src/pages/settings/ThresholdsPanel.stories.tsx` | query scoping/invalidation and Settings states |
@@ -233,7 +233,7 @@ Rules: (1) the HTTP layer reads the store's cached core and never re-runs `compu
 | Session Detail page | second letter grade appears | **L/M** | UX legibility vs the gate Report Card, not correctness |
 | Dashboard | new fleet card wired to global range | **L** | reuses existing URL filter state + card kit |
 | Threshold config | six scorecard-only values (floor, calibration minimum, A/B/C/D cutoffs) | **L/M** | validator must enforce safe integers, `[0,100]` bands, and `A > B > C > D`; hand-edited invalid values fall back to defaults |
-| `specs/gates.md` | new algorithm section | **L** | doc-owner requirement, no runtime effect |
+| `docs/gates.md` | new algorithm section | **L** | doc-owner requirement, no runtime effect |
 
 **Contract changes:** `AppConfig` gains optional `scorecardThresholds`; new `shared/scorecard-contract.ts` types are additive. Existing gate contracts and API response shapes do not change.
 
@@ -265,7 +265,7 @@ Rules: (1) the HTTP layer reads the store's cached core and never re-runs `compu
 | A10 | Every event carries **both** `baseCause` + `attribution` verbatim from the classifier | single collapsed `cause` field | makes R2 agreement literal field-equality; future-proof | R2 |
 | A11 | Before prefix-bust attribution, classify a rewritten entry as `duplicated-warmup` when it shares `promptId` and model with an earlier epoch warmup, has zero cache read, and rewrites that established warmup; otherwise retain canonical prefix/TTL/unknown attribution | reserve the kind with no detector; omit from REQ | deterministic minimum detector for the required counted-if-seen behavior | R1, R3 |
 | A12 | Empty-waste period shows first-write share `(warmup + incremental) / totalCreation`; a period with zero creation returns a distinct no-cache-activity state with `null` share | hide card; fabricate 100%; next-best insight | distinguishes healthy, inactive, loading, and broken states | R8 |
-| A13 | Record algorithm/thresholds/evidence in `specs/gates.md` | keep in ARCH only | gates.md is the Report-Card scoring domain owner | in-scope |
+| A13 | Record algorithm/thresholds/evidence in `docs/gates.md` | keep in ARCH only | gates.md is the Report-Card scoring domain owner | in-scope |
 | A14 | Scorecard prices from **live Store pricing** (`getPricing()`), not the startup route closure; waste cost basis is always `"estimated"`/`"computed"`; `PricingEditor` invalidates scorecard prefixes on save | bind startup `metadata.pricing`; per-request config read like gates; inherit session cost basis | the closure goes stale after a rate edit and the Store's pricer is already kept live; a projected waste dollar is never an observed cost | R10, N1 |
 | A15 | Engine drops `call.isSidechain === true` explicitly, not just via the `MAIN_STREAM_KEY` bucket | trust `partitionCacheStreams` bucketing alone | a sidechain call missing `agentId` falls into the `main` bucket (`classifier.ts:29-35`) and transcript JSONL is untrusted | R1 (main-thread only) |
 | A16 | ≥20-session calibration fleet lives in-memory via typed factories in `fleet.test.ts`; only minimal single-session JSONL enters `test/fixtures/` | author the whole fleet as shared JSONL fixtures | `scripts/e2e.ts:369` copies the fixture tree into the packaged E2E dataset and `discovery.test.ts:79` pins `toHaveLength(12)` | R5, N2 |
@@ -403,7 +403,7 @@ The foundation every other task imports: the wire contract (`CacheScorecardCore`
 > **Priority:** critical
 > **Depends on:** T1
 > **Satisfies REQs:** R1, R2, R3, R6 (event source), N3
-> **Footprint slice:** New: `server/scorecard/engine.ts` (`computeScorecard`), minimal single-session JSONL under `test/fixtures/`, `test/fixtures/README.md` update. Reuses `server/cache/classifier.ts` + `partitionCacheStreams`/`MAIN_STREAM_KEY` unchanged. Folds the `specs/gates.md` scorecard algorithm section.
+> **Footprint slice:** New: `server/scorecard/engine.ts` (`computeScorecard`), minimal single-session JSONL under `test/fixtures/`, `test/fixtures/README.md` update. Reuses `server/cache/classifier.ts` + `partitionCacheStreams`/`MAIN_STREAM_KEY` unchanged. Folds the `docs/gates.md` scorecard algorithm section.
 > **High-risk areas touched:** Store recompute hot path (M — engine must stay O(n log n) + lazy; the compute this task writes is what T3 runs).
 
 ### Description
@@ -478,7 +478,7 @@ The deterministic heart: one pass builds a chronological write ledger via an epo
 **Modified files:**
 - `test/fixtures/README.md` (chronology + intentional edges, if fixtures added)
 - `server/ingest/discovery.test.ts` (count update, only if fixtures added — deliberate)
-- `specs/gates.md` (scorecard algorithm + evidence contract — domain owner, A13)
+- `docs/gates.md` (scorecard algorithm + evidence contract — domain owner, A13)
 
 **Must NOT modify:**
 - `server/cache/classifier.ts` (shared primitive — reused unchanged; cause logic lives here only)
@@ -555,7 +555,7 @@ Wire the engine into the Store's existing lazy per-session `recompute()` so core
 > **Priority:** critical
 > **Depends on:** T1, T2
 > **Satisfies REQs:** R5, R7, R8, R10
-> **Footprint slice:** New: `server/scorecard/fleet.ts` (`resolveBands`, `applyGrade`, `selectBiggestLever`). Folds the `specs/gates.md` band-calibration algorithm.
+> **Footprint slice:** New: `server/scorecard/fleet.ts` (`resolveBands`, `applyGrade`, `selectBiggestLever`). Folds the `docs/gates.md` band-calibration algorithm.
 > **High-risk areas touched:** Fleet band calibration (M — the subtlest logic; a healthy long session must earn A, an all-similar fleet must not grade all F).
 
 ### Description
@@ -617,7 +617,7 @@ The pure serving-layer projector consuming cached cores: fixed bands below the c
 - `server/scorecard/fleet.test.ts`
 
 **Modified files:**
-- `specs/gates.md` (band-calibration algorithm + thresholds — domain owner, A13)
+- `docs/gates.md` (band-calibration algorithm + thresholds — domain owner, A13)
 
 **Must NOT modify:**
 - `server/store/store.ts` (fleet/range/calibration must not leak into the Store — A3)
@@ -823,7 +823,7 @@ The client-side plumbing that keeps both scorecard surfaces fresh: typed query f
 > **Priority:** high
 > **Depends on:** T7
 > **Satisfies REQs:** R6, R10
-> **Footprint slice:** New: `client/src/pages/session-detail/Scorecard.tsx` (+ `.stories.tsx`, `.test.tsx`). Modified: `client/src/pages/session-detail/SessionDetailView.tsx` (mount). Folds the `specs/claude-lens-pages.md` scorecard-section semantics.
+> **Footprint slice:** New: `client/src/pages/session-detail/Scorecard.tsx` (+ `.stories.tsx`, `.test.tsx`). Modified: `client/src/pages/session-detail/SessionDetailView.tsx` (mount). Folds the `docs/claude-lens-pages.md` scorecard-section semantics.
 > **High-risk areas touched:** Session Detail page (L/M — a second letter grade must stay legible vs. the gate Report Card).
 
 ### Description
@@ -862,7 +862,7 @@ The R6 section: grade badge or explicit ungraded state, the R1 metrics, and one 
 
 **Modified files:**
 - `client/src/pages/session-detail/SessionDetailView.tsx` (mount the section)
-- `specs/claude-lens-pages.md` (Session Detail scorecard section semantics — domain owner)
+- `docs/claude-lens-pages.md` (Session Detail scorecard section semantics — domain owner)
 
 **Must NOT modify:**
 - `client/src/pages/session-detail/ReportCard.tsx` / `server/routes/gates.ts` (shared visual space — Touched but not changed)
@@ -877,7 +877,7 @@ The R6 section: grade badge or explicit ungraded state, the R1 metrics, and one 
 > **Priority:** high
 > **Depends on:** T7
 > **Satisfies REQs:** R7, R8, R10
-> **Footprint slice:** New: `client/src/pages/dashboard/BiggestLeverCard.tsx` (+ `.stories.tsx`, `.test.tsx`). Modified: `client/src/pages/dashboard/Dashboard.tsx` (mount). Folds the `specs/claude-lens-pages.md` card semantics.
+> **Footprint slice:** New: `client/src/pages/dashboard/BiggestLeverCard.tsx` (+ `.stories.tsx`, `.test.tsx`). Modified: `client/src/pages/dashboard/Dashboard.tsx` (mount). Folds the `docs/claude-lens-pages.md` card semantics.
 > **High-risk areas touched:** Dashboard (L — reuses existing URL filter state + card kit).
 
 ### Description
@@ -915,7 +915,7 @@ The one-investigation card: the single largest in-range waste event with `kind`/
 
 **Modified files:**
 - `client/src/pages/dashboard/Dashboard.tsx` (mount the card)
-- `specs/claude-lens-pages.md` (Dashboard Biggest Lever semantics — domain owner)
+- `docs/claude-lens-pages.md` (Dashboard Biggest Lever semantics — domain owner)
 
 **Must NOT modify:**
 - Existing dashboard cards / global filter state module (reused, not changed)

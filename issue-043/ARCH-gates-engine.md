@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-19
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Standalone brief — `specs/issues/P4-11-gates-engine.md` + `specs/gates.md` (binding over the brief)
+> **Requirements source:** Standalone brief — `specs/issues/P4-11-gates-engine.md` + `docs/gates.md` (binding over the brief)
 > **Type:** feature (brownfield — Phase D2 is the center of gravity)
 
 ## Architecture Summary
@@ -18,7 +18,7 @@ The issue body and `gates.md` together form the contract. There is no separate `
 | R1  | Engine ships six checks (seven gate IDs) sharing one preprocess pipeline and one scoring formula | `gates.md` §"V1 — Edit-without-verify" through §"E1/E2 — CLAUDE.md missing / bloated" + §"Report Card scoring"; issue scope |
 | R2  | Shared preprocessing: dedupe by `message.id` (already done at ingest), exclude `isSidechain: true` calls, classify `Edit`/`Write` vs `Bash` tool_use blocks | `gates.md` §"Shared preprocessing" |
 | R3  | Each gate emits `{ gateId, status: pass \| warn \| fail, evidence: GateEvidence[] }` with the asymmetric shape per `gates.md` §1: V1/V2/P3/C3/K2 evidence is turn-keyed (`turnN`, `callId`); E1/E2 evidence is session-scoped (`filePath`, `detail` only) | `gates.md` §1 + decisions log 2026-07-06 |
-| R4  | Per-gate scenario fixtures added under the #P0-3 `test/fixtures/` README convention | `specs/claude-lens-plan.md` line 192; existing `test/fixtures/README.md` |
+| R4  | Per-gate scenario fixtures added under the #P0-3 `test/fixtures/` README convention | `docs/claude-lens-plan.md` line 192; existing `test/fixtures/README.md` |
 | R5  | K2 imports the miss-attribution classifier built in #P4-9 (#41) — does not reimplement it | issue body "Dependencies"; `server/cache/classifier.ts` already exists |
 | R6  | Engine ships configurable-threshold plumbing + defaults; the Settings UI for threshold editing belongs to #P4-15 | issue body; `gates.md` §"Configurable constants" |
 | R7  | E1/E2 evidence is `{ filePath, detail }` only — consumers must not assume evidence is turn-keyed | issue body; `gates.md` §1 |
@@ -296,7 +296,7 @@ Nothing deleted. No replacement.
 | `server/ingest/parse-transcript.ts` | The engine assumes `message.id` dedupe has already happened (R2 — "dedupe API calls by `message.id` before any counting"). The dedupe is done at ingest; the engine does not re-dedupe. A regression that removed dedupe would silently double-count tool_result bytes in C3 and cause writes in V2 to look like repeated commands. |
 | `server/store/store.ts` | The route reads session/turns/calls from the store. Any future API change (e.g. dropping `turns` from the read API) breaks the route. Existing tests cover the read shape. |
 | `shared/cache-lab-contract.ts` | K2's evidence embeds the `ClassifierTrace` shape. Adding/removing fields there is a wire-shape change that #P4-12's UI sees directly. |
-| `specs/gates.md` | Source of truth for all six check rules. Any divergence between this doc and the engine code is a defect; the spec wins. |
+| `docs/gates.md` | Source of truth for all six check rules. Any divergence between this doc and the engine code is a defect; the spec wins. |
 
 ## Areas of Impact
 
@@ -309,7 +309,7 @@ Nothing deleted. No replacement.
 | `#P4-4 / Sessions page` (gate-score column) | The existing stub per `claude-lens-plan.md` line 171 ("gate-score column stubs until #P4-12") gets populated by #P4-12; this task has no direct edit. | L | No contract change. |
 | `~/.claude-lens/config.json` schema | Gains an optional `gateThresholds` key. Existing `{budget: ...}` files are untouched (settings.ts merges). | L | `writeConfig` merges; `readConfig` returns `DEFAULT_CONFIG` on missing/malformed. New key is optional. |
 | `test/fixtures/` tree | Grows by seven session files. Existing sessions are untouched; the 5555… session's README entry gains a "dual ownership" line. | L | Purely additive; no fixture is replaced. |
-| `specs/gates.md` | Source-of-truth doc for all six checks. No changes from this task — the engine is required to match the doc, not the other way around. | M | Any divergence surfaces in code review; the spec wins. |
+| `docs/gates.md` | Source-of-truth doc for all six checks. No changes from this task — the engine is required to match the doc, not the other way around. | M | Any divergence surfaces in code review; the spec wins. |
 
 **Contract changes:**
 
@@ -378,7 +378,7 @@ Nothing deleted. No replacement.
 | `server/ingest/parse-transcript.ts` (message.id dedupe) | A regression that removed dedupe would double-count tool_result bytes in C3 and double-fire V2 commands | Ingest tests assert dedupe; engine tests use already-deduped inputs from the store |
 | `server/store/store.ts` (read shape) | If the read API drops `turns`, the new route breaks | Existing route tests cover read shape |
 | `shared/cache-lab-contract.ts` (ClassifierTrace shape) | Adding/removing fields is a wire-shape change visible to #P4-12 | Shared contract tests exist; engine tests assert the trace is embedded verbatim |
-| `specs/gates.md` (source of truth) | If the doc diverges from the code, the spec wins — code review catches it | Issue-acceptance review checklist explicitly cross-references each criterion to the gate file |
+| `docs/gates.md` (source of truth) | If the doc diverges from the code, the spec wins — code review catches it | Issue-acceptance review checklist explicitly cross-references each criterion to the gate file |
 
 ## Open Questions
 

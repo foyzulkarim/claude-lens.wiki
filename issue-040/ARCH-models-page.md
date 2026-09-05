@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-19
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Plan task #P4-8 (`specs/issues/P4-8-models-page.md`, GitHub issue #40) — page contract defined in `specs/claude-lens-pages.md` §6; visual reference at `specs/pages/models.html`.
+> **Requirements source:** Plan task #P4-8 (`specs/issues/P4-8-models-page.md`, GitHub issue #40) — page contract defined in `docs/claude-lens-pages.md` §6; visual reference at `specs/pages/models.html`.
 > **Type:** feature (brownfield — page composition on top of the page-pattern gate shipped in #P4-2/#34)
 
 ## Architecture Summary
@@ -225,7 +225,7 @@ Each appends `&model=…` / `&version=…` / `&entrypoint=…` to the existing s
 | `client/src/pages/Models.tsx`                   | Stub replaced by re-export `import { Models } from "./models/Models.js";` (one-liner shim).      |
 | `client/src/routes.ts`                          | No change (route already exists).                                                                 |
 | `client/src/layout/AppShell.tsx` (likely)       | If `models` link isn't already wired with the page-label order, no change — confirmed via `routes.ts:navRoutes` derivation. |
-| `specs/claude-lens-plan.md`                     | Flip the #P4-8 checkbox (manual step on sign-off per the issue's definition-of-done).            |
+| `docs/claude-lens-plan.md`                     | Flip the #P4-8 checkbox (manual step on sign-off per the issue's definition-of-done).            |
 
 ### Deleted / replaced
 
@@ -262,7 +262,7 @@ Each appends `&model=…` / `&version=…` / `&entrypoint=…` to the existing s
 **Contract changes:** None. No shared type, no HTTP shape, no event payload changes.
 
 **Cross-cutting ripples:**
-- **Telemetry:** None new. Existing WS invalidation bus already invalidates `qk.metrics` queries when an `/api/metrics` dependency invalidates (`specs/claude-lens-architecture.md` §7).
+- **Telemetry:** None new. Existing WS invalidation bus already invalidates `qk.metrics` queries when an `/api/metrics` dependency invalidates (`docs/claude-lens-architecture.md` §7).
 - **Build pipeline:** None. Same Vite + esbuild path; same Biome + Vitest gate.
 - **Feature flags:** None. Tier gating is already a primitive.
 - **Auth / perms:** None — local app.

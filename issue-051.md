@@ -14,7 +14,7 @@ The only code touched was tooling: `server/ingest/benchmark.ts` gained a **data-
 transcript-JSONL bytes, excluding cost/turn-boundary sidecars, via the shared `classifyPath`
 classifier), a **`--roots <path>` flag** (through a shared `parseRootsFlag`/`argv.ts` helper that
 `cli.ts` also adopts so the two can't drift), and a ready-to-paste Markdown output row. The #P5-1 row
-and checkbox in `specs/claude-lens-plan.md` were filled/flipped.
+and checkbox in `docs/claude-lens-plan.md` were filled/flipped.
 
 ## Docs
 

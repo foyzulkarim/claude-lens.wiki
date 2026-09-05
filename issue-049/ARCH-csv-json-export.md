@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-19
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** `specs/context/49.md` (GitHub issue #49) — tracing to `specs/claude-lens-plan.md` #P4-17, `specs/claude-lens-architecture.md` §9 (`GET /api/export`) and §11 (permalink = query-string state), `specs/claude-lens-pages.md` §0 (global analytics layer)
+> **Requirements source:** `specs/context/49.md` (GitHub issue #49) — tracing to `docs/claude-lens-plan.md` #P4-17, `docs/claude-lens-architecture.md` §9 (`GET /api/export`) and §11 (permalink = query-string state), `docs/claude-lens-pages.md` §0 (global analytics layer)
 > **Type:** feature
 
 ## Architecture Summary

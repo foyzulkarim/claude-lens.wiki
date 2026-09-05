@@ -44,12 +44,12 @@ Pure repo-hygiene PR: retires 6 files from `specs/`/root that are verified byte-
 
 | # | Severity | File | Line | Issue | Recommendation |
 |---|----------|------|------|-------|----------------|
-| 1 | 🟡 Medium | `specs/claude-lens-plan.md:79`, `specs/issues/P1-6-wiki-archive-maintenance.md:24-25,32` | — | `#P1-6`'s acceptance criteria reference `docs/issue-008.md`/`docs/issue-018.md`, but the archive convention has been wiki-only since 2026-07-11 — no `docs/` prefix exists in the main repo, and hub pages live at the wiki root as `issue-008.md`/`issue-018.md`. The same sentence in `P1-6-wiki-archive-maintenance.md:18` correctly writes `issue-013.md` with no prefix, making the inconsistency self-evident against its own neighboring line. | Drop the stale `docs/` prefix in both files (3 occurrences in the issue file, 1 in `plan.md`). |
+| 1 | 🟡 Medium | `docs/claude-lens-plan.md:79`, `specs/issues/P1-6-wiki-archive-maintenance.md:24-25,32` | — | `#P1-6`'s acceptance criteria reference `docs/issue-008.md`/`docs/issue-018.md`, but the archive convention has been wiki-only since 2026-07-11 — no `docs/` prefix exists in the main repo, and hub pages live at the wiki root as `issue-008.md`/`issue-018.md`. The same sentence in `P1-6-wiki-archive-maintenance.md:18` correctly writes `issue-013.md` with no prefix, making the inconsistency self-evident against its own neighboring line. | Drop the stale `docs/` prefix in both files (3 occurrences in the issue file, 1 in `plan.md`). |
 | 2 | 💭 Low | `specs/issues/P1-6-wiki-archive-maintenance.md:44` | 44 | References `specs/architecture/ARCH-wiki-archive-structure.md`, which no longer exists in the main repo — it was archived to `.wiki/issue-065/ARCH-wiki-archive-structure.md` before this PR (carried over verbatim from the file being renamed, not newly introduced by this PR). | Update the reference to point at the wiki location (or drop it, since the correlation-model summary above it already covers the same ground). |
 
 ### Coverage Checklist
 - [x] All 6 deleted files — content preserved in wiki before repo-side deletion ✅ → no issues
-- [x] `specs/claude-lens-plan.md` checkbox flip + 2 new decisions-log rows — accurate, no contradictions ✅ → no issues
+- [x] `docs/claude-lens-plan.md` checkbox flip + 2 new decisions-log rows — accurate, no contradictions ✅ → no issues
 - [x] `specs/issues/P1-6-wiki-archive-maintenance.md` — internal consistency with `plan.md`'s new `#P1-6` entry ⚠️ → Finding #1
 - [x] Dangling references to deleted/renamed paths elsewhere in the repo — none found beyond the documenting decisions-log rows (expected) ✅ → no issues
 - [x] Stale path references carried over from the renamed source file ⚠️ → Finding #2

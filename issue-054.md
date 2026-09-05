@@ -14,7 +14,7 @@ What actually shipped, versus what the task was written against:
 - **Install command** `npx @foyzulkarim/claude-lens@latest`
 - Manual publish by `foyzulkarim`, matching the no-automation decision
 
-**Correction to the acceptance criterion.** The issue body (and `specs/claude-lens-plan.md`) state
+**Correction to the acceptance criterion.** The issue body (and `docs/claude-lens-plan.md`) state
 `npx claude-lens@latest`, but the unscoped `claude-lens` name on npm belongs to another publisher,
 so that literal command resolves to an unrelated package. #P0-4 had already secured the scoped name
 correctly; the issue text and plan doc are simply stale on this point, and the criterion is met by
@@ -31,6 +31,6 @@ outcome captured in the closing comment.)
 Published and closed. The version target in the task title was already overtaken by events — the
 plan doc's own #P5-4 note (2026-07-22) flags that a release shipped ahead of this issue and that
 #P6-1 must now publish past it with #109 included. Open follow-ups carried out of this issue: refresh
-the stale unscoped install command in `specs/claude-lens-plan.md`, and reconcile #P5-4's version
+the stale unscoped install command in `docs/claude-lens-plan.md`, and reconcile #P5-4's version
 target against #P6-1 before Phase 5 is called done. See also [issue-052](issue-052) for the tarball
 hygiene verification against this same release.

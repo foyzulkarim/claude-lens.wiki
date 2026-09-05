@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-19
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** `specs/claude-lens-pages.md` §10, `specs/claude-lens-architecture.md` §9–10, `specs/gates.md` §"Configurable constants", issue #47 / #P4-15 (`specs/context/47.md`)
+> **Requirements source:** `docs/claude-lens-pages.md` §10, `docs/claude-lens-architecture.md` §9–10, `docs/gates.md` §"Configurable constants", issue #47 / #P4-15 (`specs/context/47.md`)
 > **Type:** feature (brownfield — extends #P4-10's budget-only config store)
 
 ## Architecture Summary

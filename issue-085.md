@@ -6,7 +6,7 @@ Made the Phase 4 parallel-scheduling contract executable before the first lane o
 project-local `/move-to-worktree` and `/finish-worktree` skills (fail-closed on dirty or ambiguous
 state; finish verifies a merged PR and closed issue before any destructive cleanup), rewrote the
 Phase 4 issue records and GitHub bodies (#33–#50) from the old serial `Depends on`/`Unblocks` chain
-to the hard start gates in `specs/claude-lens-phase4-parallelization.md`, filed #P4-19 as #84 into
+to the hard start gates in `docs/claude-lens-phase4-parallelization.md`, filed #P4-19 as #84 into
 the serial spine between #33 and #34, and isolated every lane's ports behind one
 `CLAUDE_LENS_PORT_BASE` value (backend = base, Vite = base+1, E2E = base+2, Storybook = base+3;
 `/move-to-worktree` assigns `4128 + 10 × issue#` per lane). The motivating hazard: `server/cli.ts`

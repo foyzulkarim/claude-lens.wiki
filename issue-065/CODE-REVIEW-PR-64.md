@@ -27,7 +27,7 @@
 
 ## Verdict: ✅ APPROVE
 
-This PR hardens the closed-issue wiki archive convention cleanly: the new correlation model in `specs/wiki-structure.md` is unambiguous, the rewritten `archive-issue` skill is precise enough for an agent to execute deterministically, and independent cross-checks confirm **all 19 REQ requirements (R1–R15, N1–N4)** and **all 31 task-checklist items (T1–T3)** are genuinely satisfied — not just asserted as "done." The #13 archive was correctly left untouched (`git diff --stat` confirms zero content drift), matching the PR's own stated scope boundary.
+This PR hardens the closed-issue wiki archive convention cleanly: the new correlation model in `docs/wiki-structure.md` is unambiguous, the rewritten `archive-issue` skill is precise enough for an agent to execute deterministically, and independent cross-checks confirm **all 19 REQ requirements (R1–R15, N1–N4)** and **all 31 task-checklist items (T1–T3)** are genuinely satisfied — not just asserted as "done." The #13 archive was correctly left untouched (`git diff --stat` confirms zero content drift), matching the PR's own stated scope boundary.
 
 **Post-review fixes applied (2026-07-11):** all three documentation findings (D1–D3) were fixed in follow-up commits on this branch. The one pre-existing, explicitly-scoped-out inconsistency (issue #13's hub predates the new mandatory `PR(s):` field, finding T1) is intentionally left as-is per ARCH decision A11, and is now tracked as **issue #66**. Finding T2 (Unphased/multi-entry/multi-review behavior unexercised) remains a manual follow-up verification point for whenever a second issue is archived — nothing to fix in code today.
 
@@ -43,14 +43,14 @@ This PR hardens the closed-issue wiki archive convention cleanly: the new correl
 
 ## Documentation
 
-**Files reviewed:** `.claude/skills/archive-issue/SKILL.md`, `CLAUDE.md`, `docs/Home.md`, `docs/_Sidebar.md`, `docs/issue-013.md` + sub-pages, `specs/architecture/ARCH-wiki-archive-structure.md`, `specs/claude-lens-plan.md`, `specs/context/13.md`, `specs/issues/P0-8-wiki-archive-structure.md`, `specs/issues/P1-1-scaffold-three-root-ts-package.md`, `specs/requirements/REQ-wiki-archive-structure.md`, `specs/wiki-structure.md`
+**Files reviewed:** `.claude/skills/archive-issue/SKILL.md`, `CLAUDE.md`, `docs/Home.md`, `docs/_Sidebar.md`, `docs/issue-013.md` + sub-pages, `specs/architecture/ARCH-wiki-archive-structure.md`, `docs/claude-lens-plan.md`, `specs/context/13.md`, `specs/issues/P0-8-wiki-archive-structure.md`, `specs/issues/P1-1-scaffold-three-root-ts-package.md`, `specs/requirements/REQ-wiki-archive-structure.md`, `docs/wiki-structure.md`
 
 ### Findings
 
 | # | Severity | File | Line | Issue | Recommendation | Outcome |
 |---|----------|------|------|-------|-----------------|---------|
-| D1 | 🟡 Medium | `specs/wiki-structure.md` | 24 | The "Why" section promises "the **Correlation model** and **Phase grouping** sections below address those" — but there is no `## Phase grouping` heading anywhere in the document; that content is actually split across `## The model` and `## Rules that matter`. A reader following this forward-reference literally won't find the named section. | Either add a `## Phase grouping` heading, or reword line 24 to name the sections that actually exist. | ✅ Fixed — L24 reworded to name "The model" and "Rules that matter" directly. |
-| D2 | 💭 Low | `specs/wiki-structure.md` L107-109 vs `SKILL.md` L68-69 | 107 / 68 | `SKILL.md` Step 3 distinguishes "branch-mode review" (`— (branch review)`) from "no review at all" (`—`), but `wiki-structure.md` — which `SKILL.md` explicitly defers to as "the authority" it must not re-define — only documents the branch-mode case. The skill is quietly introducing a rule the spec should own. | Add the "no review at all → `—`" case to `wiki-structure.md`'s mandatory-key-line bullet. | ✅ Fixed — L110 now specifies the no-review-at-all case. |
+| D1 | 🟡 Medium | `docs/wiki-structure.md` | 24 | The "Why" section promises "the **Correlation model** and **Phase grouping** sections below address those" — but there is no `## Phase grouping` heading anywhere in the document; that content is actually split across `## The model` and `## Rules that matter`. A reader following this forward-reference literally won't find the named section. | Either add a `## Phase grouping` heading, or reword line 24 to name the sections that actually exist. | ✅ Fixed — L24 reworded to name "The model" and "Rules that matter" directly. |
+| D2 | 💭 Low | `docs/wiki-structure.md` L107-109 vs `SKILL.md` L68-69 | 107 / 68 | `SKILL.md` Step 3 distinguishes "branch-mode review" (`— (branch review)`) from "no review at all" (`—`), but `wiki-structure.md` — which `SKILL.md` explicitly defers to as "the authority" it must not re-define — only documents the branch-mode case. The skill is quietly introducing a rule the spec should own. | Add the "no review at all → `—`" case to `wiki-structure.md`'s mandatory-key-line bullet. | ✅ Fixed — L110 now specifies the no-review-at-all case. |
 | D3 | 💭 Low | `CLAUDE.md` | 55 | The sub-page vocabulary list ("requirements/architecture/review/findings/decisions") omits `assets/`, which both `wiki-structure.md` and `SKILL.md` include. Minor, since CLAUDE.md is a summary pointer, not the authority — but it's the doc most contributors skim first. | Append `/assets` to L55's list. | ✅ Fixed — `/assets` added. |
 
 ### Verified as correct (no finding)
@@ -75,7 +75,7 @@ This PR hardens the closed-issue wiki archive convention cleanly: the new correl
 | # | Severity | File | Issue | Recommendation | Outcome |
 |---|----------|------|-------|-----------------|---------|
 | T1 | 🟡 Medium | `docs/issue-013.md` | Still lacks the new mandatory `PR(s):` key line (R8/N2) — the one existing archived hub is non-conformant to the hardened convention. This is deliberately scoped out (ARCH A11, REQ Out-of-Scope: "retroactively re-archiving issue #13... separate follow-up") and the diff correctly does **not** touch it. | Confirm a tracking issue exists for the #13 hub backfill so it isn't forgotten — not a blocker for this PR. | ✅ Tracked — filed as [issue #66](https://github.com/foyzulkarim/claude-lens/issues/66); intentionally left unfixed in this PR per A11. |
-| T2 | 💭 Low | `specs/wiki-structure.md`, `SKILL.md` | R9 (Unphased bucket), R10 (multi-task-absorption listing), and R11 (ascending sort with multiple entries) are documented correctly but structurally unexercised — only one issue (#13) is archived so far, so there's no live example with 2+ entries in a phase, an Unphased entry, or a multi-review naming collision. | Acceptable for a docs/convention PR. Flag as a manual verification point once a second issue (e.g. this PR's own #65, likely landing Unphased) gets archived. | No change needed — remains a manual future verification point, not a code fix. |
+| T2 | 💭 Low | `docs/wiki-structure.md`, `SKILL.md` | R9 (Unphased bucket), R10 (multi-task-absorption listing), and R11 (ascending sort with multiple entries) are documented correctly but structurally unexercised — only one issue (#13) is archived so far, so there's no live example with 2+ entries in a phase, an Unphased entry, or a multi-review naming collision. | Acceptable for a docs/convention PR. Flag as a manual verification point once a second issue (e.g. this PR's own #65, likely landing Unphased) gets archived. | No change needed — remains a manual future verification point, not a code fix. |
 
 ### Manual checks (⚠️)
 
@@ -103,7 +103,7 @@ None.
 
 ### Should Address (🟡 Medium)
 
-- D1 — Fix the dangling "Phase grouping" section cross-reference in `specs/wiki-structure.md` L24.
+- D1 — Fix the dangling "Phase grouping" section cross-reference in `docs/wiki-structure.md` L24.
 - T1 — Confirm/file a tracking issue for backfilling #13's hub `PR(s):` line.
 
 ### Nice to Have (💭 Low)

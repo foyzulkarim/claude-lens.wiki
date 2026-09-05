@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-19
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** `specs/claude-lens-pages.md` §4, `specs/issues/P4-6-turn-inspector-page.md` (issue #38)
+> **Requirements source:** `docs/claude-lens-pages.md` §4, `specs/issues/P4-6-turn-inspector-page.md` (issue #38)
 > **Type:** feature
 
 ## Architecture Summary

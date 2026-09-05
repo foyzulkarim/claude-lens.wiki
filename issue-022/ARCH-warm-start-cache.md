@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-13
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** `specs/claude-lens-plan.md` #P2-5, `specs/claude-lens-architecture.md` §5.6 (issue #22)
+> **Requirements source:** `docs/claude-lens-plan.md` #P2-5, `docs/claude-lens-architecture.md` §5.6 (issue #22)
 > **Type:** feature (brownfield — extends the ingest pipeline)
 
 ## Architecture Summary

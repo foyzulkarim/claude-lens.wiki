@@ -3,7 +3,7 @@
 > **Date:** 2026-07-16
 > **Status:** Final
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Standalone plan-task brief — `specs/context/32.md`; authoritative sources `specs/claude-lens-plan.md` #P3-5 and `specs/claude-lens-architecture.md` §13
+> **Requirements source:** Standalone plan-task brief — `specs/context/32.md`; authoritative sources `docs/claude-lens-plan.md` #P3-5 and `docs/claude-lens-architecture.md` §13
 > **Type:** infrastructure
 > **Consolidates:** former `specs/architecture/ARCH-e2e-smoke.md` draft
 

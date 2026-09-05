@@ -4,7 +4,7 @@
 > **Phase:** 2 of 5 (System Architecture)
 > **Requirements source:** Standalone brief — see Inferred Requirements; grounded in
 > `specs/context/36.md`, `specs/issues/P4-4-sessions-page.md`,
-> `specs/claude-lens-pages.md` §2, and `specs/claude-lens-architecture.md` §9
+> `docs/claude-lens-pages.md` §2, and `docs/claude-lens-architecture.md` §9
 > **Type:** feature
 
 ## Architecture Summary
@@ -22,7 +22,7 @@ categorical, cost, gate, and drilldown semantics.
 
 | ID | Inferred Requirement | Source |
 |---|---|---|
-| R1 | Replace `/sessions` with all eight sections in the binding Sessions page table. | `specs/claude-lens-pages.md` §2; issue #36 |
+| R1 | Replace `/sessions` with all eight sections in the binding Sessions page table. | `docs/claude-lens-pages.md` §2; issue #36 |
 | R2 | Preserve global range/project/model/branch/host filters and add cost, gate-status, has-drilldown, and entrypoint filtering for the whole page. | Sessions page row 2; user direction to make behavior consistent |
 | R3 | Render an exactly pageable and server-sortable session table covering computed cost, tokens, turns, duration, cache percentage, branch, version, and future gate/premium fields. | Sessions page row 3; architecture §9 |
 | R4 | Toggle between table and Gantt/timeline presentations without changing or refetching the matched population. | Sessions page row 4; `sessions.html` |
@@ -422,7 +422,7 @@ _The concrete answer to "where does this land in the codebase?" — produced dur
 | `client/src/pages/dashboard/*` | Multiple components consume the compact sessions response and aggregate metrics wrapper; defaults must remain compatible. |
 | `client/src/charts/ChartCard.tsx` | Existing time-series caller of `Chart` and aggregate metrics wrapper must remain behaviorally identical. |
 | `specs/pages/sessions.html` and `specs/pages/sessions.png` | Read-only visual references; spec table overrides their missing compare/tags sections. |
-| `specs/claude-lens-pages.md` and `specs/claude-lens-plan.md` | Binding scope/sequence sources; this architecture does not rewrite requirements or prematurely flip the issue checkbox. |
+| `docs/claude-lens-pages.md` and `docs/claude-lens-plan.md` | Binding scope/sequence sources; this architecture does not rewrite requirements or prematurely flip the issue checkbox. |
 | `test/fixtures/projects/**/*.jsonl` | Existing four-session fixture population should drive the new smoke test without task-specific data fabrication unless implementation proves a gap. |
 
 ## Areas of Impact
@@ -1381,4 +1381,4 @@ gate, not a place to add product behavior or rewrite fixtures to suit the UI.
 
 - `test/fixtures/projects/**/*.jsonl` (reuse unless a real coverage gap is demonstrated)
 - `specs/pages/sessions.html` and `specs/pages/sessions.png` (visual references)
-- `specs/claude-lens-plan.md` (checkbox flips only when issue closes)
+- `docs/claude-lens-plan.md` (checkbox flips only when issue closes)

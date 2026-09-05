@@ -8,7 +8,7 @@
 ## Architecture Summary
 
 This is a convention refactor, not runtime code: the "system" is a pair of authoring documents plus
-the shape of a mirrored `docs/` tree. The **spec** (`specs/wiki-structure.md`) defines *what* the
+the shape of a mirrored `docs/` tree. The **spec** (`docs/wiki-structure.md`) defines *what* the
 archive looks like — a correlation model, an issue-centric hub layout, and phase-grouped indexes; the
 **skill** (`.claude/skills/archive-issue/SKILL.md`) defines *how* an issue is retired step-by-step.
 The central new idea is an **anchor-first resolution algorithm**: the issue record
@@ -153,7 +153,7 @@ The "interface" is the skill's step contract — the executable procedure.
 
 | Module / File | Responsibility | Allowed Dependencies |
 |---------------|----------------|----------------------|
-| `specs/wiki-structure.md` | Layout contract: correlation model, hub/sub-page shape, grouping rules | References `plan.md` (phases), CLAUDE.md (delivery pipeline) |
+| `docs/wiki-structure.md` | Layout contract: correlation model, hub/sub-page shape, grouping rules | References `plan.md` (phases), CLAUDE.md (delivery pipeline) |
 | `.claude/skills/archive-issue/SKILL.md` | Executable retirement procedure | Reads `wiki-structure.md` as authority; must not re-define layout |
 | `docs/Home.md`, `docs/_Sidebar.md` | Phase-grouped navigation index | Link only hubs; never sub-pages directly |
 | `docs/issue-NNN.md` + `issue-NNN/*` | Per-issue archive record | Self-contained; no dependency on `specs/` |
@@ -169,12 +169,12 @@ are new *vocabulary* but are only created when a future issue actually has such 
 
 | Path | What changes here |
 |------|-------------------|
-| `specs/wiki-structure.md` | Add "Correlation model" section w/ resolution table; expand "Rules that matter" for phase grouping, Unphased bucket, primary-task grouping, multi-review naming, mandatory hub key line; add open sub-page vocabulary; update ASCII example to phase-grouped `Home.md`; add sort-order + ✓/◐ status rules |
+| `docs/wiki-structure.md` | Add "Correlation model" section w/ resolution table; expand "Rules that matter" for phase grouping, Unphased bucket, primary-task grouping, multi-review naming, mandatory hub key line; add open sub-page vocabulary; update ASCII example to phase-grouped `Home.md`; add sort-order + ✓/◐ status rules |
 | `.claude/skills/archive-issue/SKILL.md` | Rewrite Step 1–2 as anchor-first resolve+derive; Step 2 branch-match reviews (`Target` row), support multiple; Step 3 mandatory `PR(s):` key line; Step 4 multi-review + open-vocabulary sub-page naming; Step 5 phase-grouped index insert with find-or-create heading + issue# sort + ✓/◐ refresh |
 | `docs/Home.md` | Reshape flat "Issues" list → `## Phase N` headings (+ Unphased) with ✓/◐ status; re-slot existing issue-013 under `## Phase 1` |
 | `docs/_Sidebar.md` | Reshape flat "Issues" list → phase-grouped headings; re-slot issue-013 under Phase 1 |
 | `CLAUDE.md` (L48, L53, L55) | Update the three convention references to name phase grouping + open vocabulary (currently say "requirements/architecture/review" only) |
-| `specs/claude-lens-plan.md` (~L260) | Add a decisions-log row recording the hardening (correlation model, phase grouping, key preservation) |
+| `docs/claude-lens-plan.md` (~L260) | Add a decisions-log row recording the hardening (correlation model, phase grouping, key preservation) |
 
 ### Deleted / replaced
 
@@ -292,13 +292,13 @@ commit for cross-doc consistency (ARCH cross-cutting ripple)._
 
 ## Task T1: Expand the layout spec — correlation model + phase grouping
 
-> **Status:** done — `specs/wiki-structure.md` expanded with Correlation model, phase grouping/Unphased/primary-task, multi-review naming, open vocabulary, mandatory branch-mode-aware hub key line, sort/status rules, updated ASCII example, and the `create-issue` dependency note. All checklist items verified (`grep -in "flat"` shows no contradicting flat-list language).
+> **Status:** done — `docs/wiki-structure.md` expanded with Correlation model, phase grouping/Unphased/primary-task, multi-review naming, open vocabulary, mandatory branch-mode-aware hub key line, sort/status rules, updated ASCII example, and the `create-issue` dependency note. All checklist items verified (`grep -in "flat"` shows no contradicting flat-list language).
 > **Verification:** checklist
 > **Effort:** m
 > **Priority:** critical
 > **Depends on:** None
 > **Satisfies REQs:** R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, N1, N2, N3, N4
-> **Footprint slice:** Modified: `specs/wiki-structure.md`
+> **Footprint slice:** Modified: `docs/wiki-structure.md`
 > **High-risk areas touched:** `create-issue` coupling (M) — the resolution table depends on its filename/frontmatter contract
 
 ## Task T2: Rewrite the archive-issue skill as an anchor-first executor
@@ -320,5 +320,5 @@ commit for cross-doc consistency (ARCH cross-cutting ripple)._
 > **Priority:** high
 > **Depends on:** T1
 > **Satisfies REQs:** R3, R11, R12, R14
-> **Footprint slice:** Modified: `docs/Home.md`, `docs/_Sidebar.md`, `CLAUDE.md` (L48/L53/L55), `specs/claude-lens-plan.md`
+> **Footprint slice:** Modified: `docs/Home.md`, `docs/_Sidebar.md`, `CLAUDE.md` (L48/L53/L55), `docs/claude-lens-plan.md`
 > **High-risk areas touched:** Existing #13 archive (L) — re-slot its index link without touching its hub content

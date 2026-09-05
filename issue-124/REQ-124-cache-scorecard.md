@@ -62,7 +62,7 @@ If we don't do it: the dashboard stays a passive readout, users keep paying for 
 
 **One investigation per visit.** The Biggest Lever card surfaces exactly one event — the largest — never a list. Its job is to start an investigation, not to be a report.
 
-**Spec ownership.** The scorecard algorithm, its thresholds (grade floor, calibration history minimum, bands), and its evidence contract must be recorded in `specs/gates.md` (the domain owner for Report Card–style scoring) as part of this work.
+**Spec ownership.** The scorecard algorithm, its thresholds (grade floor, calibration history minimum, bands), and its evidence contract must be recorded in `docs/gates.md` (the domain owner for Report Card–style scoring) as part of this work.
 
 **Why these rules matter:**
 - Blending idle-expiry into the grade makes long real sessions fail unfairly (prototype: 35 of the author's 72 real sessions graded F) — users learn to dismiss a card that is always red, killing the whole behavioral premise.
@@ -116,7 +116,7 @@ If we don't do it: the dashboard stays a passive readout, users keep paying for 
 - Session Detail scorecard section with per-event turn deep links
 - Dashboard "Biggest lever this week" card (largest waste event in active time range, positive empty state)
 - Live-update behavior for open sessions
-- Recording the scorecard algorithm, thresholds, and evidence contract in `specs/gates.md`
+- Recording the scorecard algorithm, thresholds, and evidence contract in `docs/gates.md`
 - Synthetic fixtures covering the acceptance criteria above (never copied from real transcripts)
 
 ### Out of Scope
@@ -132,7 +132,7 @@ If we don't do it: the dashboard stays a passive readout, users keep paying for 
 
 - Exact default grade bands and the calibration mapping (e.g. percentile cutoffs) once the ≥ 20-session threshold is met.
   - **Impact if unresolved:** grades could be uniformly harsh or uniformly flattering at launch, weakening the hook either way.
-  - **Suggested default:** start from the prototype's bands applied to the hygiene-only score, validated against the author's own fleet so that healthy long sessions land A/B and the known-bad sessions land D/F; tune the calibration rule in Phase 2 against `specs/gates.md`.
+  - **Suggested default:** start from the prototype's bands applied to the hygiene-only score, validated against the author's own fleet so that healthy long sessions land A/B and the known-bad sessions land D/F; tune the calibration rule in Phase 2 against `docs/gates.md`.
 - Whether the Biggest Lever card ranks events by raw re-written tokens or by estimated dollar cost when pricing is available.
   - **Impact if unresolved:** a large-token event on a cheap model could outrank a costlier event on an expensive model.
   - **Suggested default:** rank by tokens (always available, tier-honest); show dollars as context. Revisit when premium pricing enrichment lands.

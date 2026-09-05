@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-11
 > **Type:** infrastructure (process/documentation convention)
-> **Source:** verbal brief — "take a step back and see how we structure the wiki according to the files we have and will have for each coming gh issue"; existing partial implementation in `specs/wiki-structure.md`, `.claude/skills/archive-issue/SKILL.md`, and `docs/issue-013*`
+> **Source:** verbal brief — "take a step back and see how we structure the wiki according to the files we have and will have for each coming gh issue"; existing partial implementation in `docs/wiki-structure.md`, `.claude/skills/archive-issue/SKILL.md`, and `docs/issue-013*`
 > **Phase:** 1 of 5 (Requirement Engineering)
 
 ## Summary
@@ -49,7 +49,7 @@ who needs to retire a closed issue correctly or later read back *why* something 
 - **A wiki reader (maintainer or future contributor)** — needs to navigate history by phase, land on
   an issue hub, and reach its reasoning docs; and to trace an archived issue back to its PR(s) and
   plan task.
-- **`specs/wiki-structure.md` and `.claude/skills/archive-issue/SKILL.md`** — the two documents this
+- **`docs/wiki-structure.md` and `.claude/skills/archive-issue/SKILL.md`** — the two documents this
   REQ's output updates; they encode the convention and the executable steps respectively.
 
 ## Functional Requirements
@@ -78,7 +78,7 @@ who needs to retire a closed issue correctly or later read back *why* something 
 |-----|-------------|----------------------|
 | N1  | **Single source of truth** — no living document is duplicated into the wiki. | The GitHub issue body, the four authoritative V2 specs, and `plan.md` exist in exactly one place (GitHub / `specs/`); the wiki links to them, never copies them. |
 | N2  | **Self-describing archive** — a hub page is intelligible with `specs/` fully emptied. | No hub page relies on a `specs/` file to be understood; all needed keys are inline (see R8). |
-| N3  | **Deterministic, low-ambiguity resolution** — the file-to-issue mapping is a documented table, not a heuristic. | `specs/wiki-structure.md` contains a correlation table mapping each source (directory, naming key) to its resolution path and destination sub-page. |
+| N3  | **Deterministic, low-ambiguity resolution** — the file-to-issue mapping is a documented table, not a heuristic. | `docs/wiki-structure.md` contains a correlation table mapping each source (directory, naming key) to its resolution path and destination sub-page. |
 | N4  | **Sortable numbering** — issue numbers zero-padded to 3 digits so the flat wiki sorts correctly past #999. | `issue-013`, not `issue-13`, everywhere (filenames, links, headings). |
 
 ## Behaviors & Domain Rules
@@ -165,7 +165,7 @@ no `<ID>` is Unphased.
 ## Scope Boundaries
 
 ### In Scope
-- Rewriting `specs/wiki-structure.md` to encode: the correlation model + resolution table, phase
+- Rewriting `docs/wiki-structure.md` to encode: the correlation model + resolution table, phase
   grouping (with Unphased + primary-task rules), the open sub-page vocabulary, multi-review handling,
   hub key-preservation, sort order, and per-phase status markers.
 - Updating `.claude/skills/archive-issue/SKILL.md` so its steps execute the above deterministically

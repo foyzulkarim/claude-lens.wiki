@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-10
 > **Type:** infrastructure
-> **Source:** GitHub issue [#13](https://github.com/foyzulkarim/claude-lens/issues/13) · architecture `specs/claude-lens-architecture.md` §1–§3, §12 · plan `specs/claude-lens-plan.md` Phase 1 + decisions log (2026-07-10). Mode B gap-fill — §2/§3 are the source-of-truth for dependency lists and layout; this REQ captures only the decisions those docs leave open.
+> **Source:** GitHub issue [#13](https://github.com/foyzulkarim/claude-lens/issues/13) · architecture `docs/claude-lens-architecture.md` §1–§3, §12 · plan `docs/claude-lens-plan.md` Phase 1 + decisions log (2026-07-10). Mode B gap-fill — §2/§3 are the source-of-truth for dependency lists and layout; this REQ captures only the decisions those docs leave open.
 > **Phase:** 1 of 5 (Requirement Engineering)
 
 ## Summary

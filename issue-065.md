@@ -2,7 +2,7 @@
 
 **Plan task:** #P0-8 · **Phase:** 0 · **PR(s):** #64 · **Closed:** 2026-07-11 · [GitHub issue #65](https://github.com/foyzulkarim/claude-lens/issues/65)
 
-The closed-issue archive convention (`specs/wiki-structure.md` + `/archive-issue`, introduced
+The closed-issue archive convention (`docs/wiki-structure.md` + `/archive-issue`, introduced
 2026-07-10 and validated against a single issue, #13) didn't hold up at scale. This hardened it with
 an **anchor-first correlation model** (the issue record is the one file holding every correlation
 key, so all other artifacts derive from it by direct lookup), **phase-grouped navigation** with an
@@ -23,7 +23,7 @@ of it beyond the single-issue #13 baseline.
 
 ## Outcome
 
-`specs/wiki-structure.md` now documents the correlation/resolution table and phase-grouped rules;
+`docs/wiki-structure.md` now documents the correlation/resolution table and phase-grouped rules;
 `.claude/skills/archive-issue/SKILL.md` executes them anchor-first; `docs/Home.md`/`_Sidebar.md`
 moved from a flat list to phase-grouped navigation; `CLAUDE.md` and `plan.md` updated to match. Issue
 #13's existing hub was deliberately left content-unchanged (only re-slotted in the index) — its

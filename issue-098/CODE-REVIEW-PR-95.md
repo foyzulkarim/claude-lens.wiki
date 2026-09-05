@@ -10,7 +10,7 @@
 | **Tech Stack** | TypeScript, React, TanStack Query, Vitest, Fastify (backend untouched by this PR) |
 | **Checks Run** | Code Quality, Test Coverage, Async Patterns, TypeScript Strictness |
 | **Checks Skipped** | Security (no auth/injection surface — pure client cache-invalidation logic), Database Patterns (no DB changes), Express Patterns (no server route changes), React Patterns / Accessibility (no JSX/markup changes), Performance (the change *is* the perf fix, covered by Async Patterns + Code Quality instead), Documentation (spec/issue drafts are process docs, not API docs), Config/Dependencies, Migration (n/a), Task Completion (general PR mode, no ARCH doc — PR's own stated scope covered qualitatively below) |
-| **Files Changed** | 6 (`client/src/ws.ts`, `client/src/ws.test.ts`, `client/src/pages/dashboard/SubscriptionWindow.tsx`, `client/src/pages/dashboard/LiveWindowCards.test.tsx`, `specs/claude-lens-plan.md`, `specs/issues/P4-20-dashboard-flicker-fix.md`) |
+| **Files Changed** | 6 (`client/src/ws.ts`, `client/src/ws.test.ts`, `client/src/pages/dashboard/SubscriptionWindow.tsx`, `client/src/pages/dashboard/LiveWindowCards.test.tsx`, `docs/claude-lens-plan.md`, `specs/issues/P4-20-dashboard-flicker-fix.md`) |
 | **Lines Changed** | +273 / -18 |
 
 ## Review Process

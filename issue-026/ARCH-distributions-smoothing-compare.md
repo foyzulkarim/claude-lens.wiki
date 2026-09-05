@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-14
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Standalone brief, grounded in settled specs — see Inferred Requirements. No REQ doc; this is a plan task (#P2-9 / issue #26), whose requirements source is `specs/claude-lens-plan.md` + `specs/claude-lens-architecture.md` §8 + `specs/claude-lens-pages.md` §8 (Pareto panel), per this repo's delivery pipeline (`CLAUDE.md`).
+> **Requirements source:** Standalone brief, grounded in settled specs — see Inferred Requirements. No REQ doc; this is a plan task (#P2-9 / issue #26), whose requirements source is `docs/claude-lens-plan.md` + `docs/claude-lens-architecture.md` §8 + `docs/claude-lens-pages.md` §8 (Pareto panel), per this repo's delivery pipeline (`CLAUDE.md`).
 > **Type:** feature (brownfield — new module against the #P2-8 metrics engine's already-settled contracts)
 
 ## Architecture Summary

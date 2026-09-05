@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-11
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Standalone — `/plan-requirements` skipped (settled plan-task; see Inferred Requirements). Authoritative scope: `specs/claude-lens-plan.md` lines 87–90; field evidence: `specs/claude-lens-data-model.md` + `specs/claude-lens-field-definitions.md`; §7/§8 of `specs/claude-lens-architecture.md`.
+> **Requirements source:** Standalone — `/plan-requirements` skipped (settled plan-task; see Inferred Requirements). Authoritative scope: `docs/claude-lens-plan.md` lines 87–90; field evidence: `docs/claude-lens-data-model.md` + `docs/claude-lens-field-definitions.md`; §7/§8 of `docs/claude-lens-architecture.md`.
 > **Type:** feature (greenfield contract design)
 
 ## Architecture Summary

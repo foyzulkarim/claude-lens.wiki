@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-14
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Plan task #P3-1 — `specs/claude-lens-plan.md` (Phase 3); authoritative specs `specs/claude-lens-architecture.md` §5 (ingest), §7 (WS protocol), §9 (route ownership)
+> **Requirements source:** Plan task #P3-1 — `docs/claude-lens-plan.md` (Phase 3); authoritative specs `docs/claude-lens-architecture.md` §5 (ingest), §7 (WS protocol), §9 (route ownership)
 > **Type:** feature (brownfield wiring)
 
 ## Architecture Summary

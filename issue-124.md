@@ -8,7 +8,7 @@ cache-cause classifier, and rolls fixable events up into a letter **hygiene grad
 expiry cost is shown as informational, never graded). Surfaced as a Session Detail scorecard
 section and one dashboard card — "Biggest lever this week" — the single largest waste event in the
 active time range, with cause, token/dollar consequence, and a deep link. Ad-hoc enhancement
-(verbal brief → REQ, not a `specs/claude-lens-plan.md` phase task); built on the K2 classifier and
+(verbal brief → REQ, not a `docs/claude-lens-plan.md` phase task); built on the K2 classifier and
 Report Card gate precedent.
 
 ## Docs

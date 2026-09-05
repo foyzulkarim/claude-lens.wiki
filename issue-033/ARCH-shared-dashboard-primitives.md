@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-17
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Plan task #P4-1 (`specs/claude-lens-plan.md`) + issue #33 acceptance criteria + `specs/claude-lens-architecture.md` §2/§3/§11 + `specs/claude-lens-pages.md` §0 legend & global layer + mockup shared elements (`specs/pages/_chrome.css`, `dashboard.html`, `sessions.html`, `models.html`, `cache-lab.html`). No REQ doc — plan-task mode; the settled specs are the requirements. R-IDs below transcribe them for traceability.
+> **Requirements source:** Plan task #P4-1 (`docs/claude-lens-plan.md`) + issue #33 acceptance criteria + `docs/claude-lens-architecture.md` §2/§3/§11 + `docs/claude-lens-pages.md` §0 legend & global layer + mockup shared elements (`specs/pages/_chrome.css`, `dashboard.html`, `sessions.html`, `models.html`, `cache-lab.html`). No REQ doc — plan-task mode; the settled specs are the requirements. R-IDs below transcribe them for traceability.
 > **Type:** feature (brownfield foundation components)
 
 ## Architecture Summary

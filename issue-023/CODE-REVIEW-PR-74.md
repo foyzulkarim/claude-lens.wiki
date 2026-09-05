@@ -10,7 +10,7 @@
 | **Tech Stack** | TypeScript (strict, Node 22), Vitest, Biome — no framework routes/DB/React touched in this diff |
 | **Checks Run** | Code Quality, Test Coverage, Performance, Error Handling, TypeScript Strictness, Runtime Behavior, Async Patterns, Migration |
 | **Checks Skipped** | Task Completion (general PR mode, no ARCH/REQ to verify against), Security (no user-facing endpoints or new attack surface), Documentation (internal implementation, no public API surface), Config-Dependencies (only an npm script added, no new deps/env vars), React/Express/Database/Accessibility (no matching files in the diff) |
-| **Files Changed** | 17 (8 new: `server/store/{store,derive-turns,derive-session,invalidation}.ts` + tests, `server/ingest/{pipeline,benchmark}.ts` + `pipeline.test.ts`; 9 modified: `package.json`, `specs/claude-lens-plan.md`, `server/ingest/{parse-transcript,warm-cache}.ts` + tests) |
+| **Files Changed** | 17 (8 new: `server/store/{store,derive-turns,derive-session,invalidation}.ts` + tests, `server/ingest/{pipeline,benchmark}.ts` + `pipeline.test.ts`; 9 modified: `package.json`, `docs/claude-lens-plan.md`, `server/ingest/{parse-transcript,warm-cache}.ts` + tests) |
 | **Lines Changed** | +1272 / -4 |
 
 ## Review Process

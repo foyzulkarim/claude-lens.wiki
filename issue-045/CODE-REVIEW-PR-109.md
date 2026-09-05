@@ -250,7 +250,7 @@ Every `isPremium` branch asserts an *upgrade* (text "exists" / "not.exist"), but
 - `markSidecarPresent` is now invoked only in tests — pipeline bypasses it; dead production path.
 - `specs/context/45.md:13` says "State: OPEN" while ARCH-45 status line says the work is already merged — post-merge state mismatch (documentation #7).
 - ARCH-45 Open Questions on lint warnings: 12 `samples[0]!` honestly counted but no follow-up issue link or "non-blocking" rationale documented.
-- ARCH-45 doesn't cite `specs/claude-lens-data-model.md §7` for `TurnBoundary.transcriptPath` cross-tier collision table.
+- ARCH-45 doesn't cite `docs/claude-lens-data-model.md §7` for `TurnBoundary.transcriptPath` cross-tier collision table.
 - Stale premium data after transcript reset (observations): `resetSession` clears `calls`/`prompts`/`toolResultBytes`/`compactions`/`turns`/`session` but retains `costSamples`/`turnBoundaries`/`costLogRow`. Combined with pipeline's no-op on premium-file removal, those arrays feed a now-empty session rollup forever. Bounded but worth a Data Health flag or wipe on transcript reset.
 - Per-call memory delta of `*Observed`/`apiMs`/`linesAdded`/`linesRemoved` fields (~5 properties × 100 k calls ≈ 4 MB additional shape-tagged slots for fully-attributed sessions — not a regression but worth profiling under `--prof` if observed-call memory shows up).
 - Test cleanup (`pipeline.test.ts:23-29`): `afterEach` calls `pipeline.stop()` then `rm`s the dir while in-flight IIFE may still be reading — errors swallowed by inner try, may produce one extra `[ingest] premium read failed` log line per leaked read.
@@ -420,7 +420,7 @@ Wait — the documentation agent reported **3 High** + 2 Medium + 2 Low. I downg
 | 6 | 💭 | `specs/architecture/ARCH-45.md` | 251-253 | Open Questions on lint warnings: no follow-up issue link, no "non-blocking" rationale. |
 | 7 | 💭 | `specs/context/45.md` | 13 | "State: OPEN" but work is post-merge — add a "Last updated: post-merge audit" timestamp. |
 
-**Observations:** `reconcile-premium.ts:4-29` header labels D1-D3, D7 but inline comments don't carry D-labels (source of the "D1-D7 documented inline" claim); `test/fixtures/README.md` doesn't cross-link existing rows to the new premium overlay section; ARCH-45 doesn't cite `specs/claude-lens-data-model.md §7` for `TurnBoundary.transcriptPath` cross-tier collision table.
+**Observations:** `reconcile-premium.ts:4-29` header labels D1-D3, D7 but inline comments don't carry D-labels (source of the "D1-D7 documented inline" claim); `test/fixtures/README.md` doesn't cross-link existing rows to the new premium overlay section; ARCH-45 doesn't cite `docs/claude-lens-data-model.md §7` for `TurnBoundary.transcriptPath` cross-tier collision table.
 
 **Coverage checklist:** D1-D7 coverage map (D4/D7 partially covered), hardcoded Cypress numbers, `costLogRow.sessionId` consumed silently by reconciler, `markSidecarPresent` is test-only seam.
 

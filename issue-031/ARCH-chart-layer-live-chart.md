@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-15
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Standalone brief — plan task #P3-4 (issue #31), requirements settled in `specs/claude-lens-plan.md`, `specs/claude-lens-architecture.md` §11, and `specs/claude-lens-pages.md` §1 Dashboard (binding over the mockup). See Inferred Requirements below for gaps this session resolved.
+> **Requirements source:** Standalone brief — plan task #P3-4 (issue #31), requirements settled in `docs/claude-lens-plan.md`, `docs/claude-lens-architecture.md` §11, and `docs/claude-lens-pages.md` §1 Dashboard (binding over the mockup). See Inferred Requirements below for gaps this session resolved.
 > **Type:** feature (brownfield — new module against an already-scaffolded app)
 
 ## Architecture Summary
@@ -484,7 +484,7 @@ without a page reload.
 - Do NOT implement Sessions-page rendering of the `from`/`to` filter — that's #P4-4 (Out of Scope). This task only needs the URL to be correct.
 - Do NOT push per-chart control state (unit/family/grain/compare/smoothing) into the URL alongside global filters — decision A4.
 - Do NOT add chart families beyond timeseries.
-- Only mount one `ChartCard` instance (cost-over-time) on the Dashboard — do not build additional Dashboard sections from `specs/claude-lens-pages.md` §1 (those are #P4-2).
+- Only mount one `ChartCard` instance (cost-over-time) on the Dashboard — do not build additional Dashboard sections from `docs/claude-lens-pages.md` §1 (those are #P4-2).
 
 ### Files Expected
 

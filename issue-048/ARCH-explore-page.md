@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-20
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** specs/claude-lens-pages.md §11 (binding page contract); specs/issues/P4-16-explore-page.md; specs/pages/explore.html (visual acceptance target)
+> **Requirements source:** docs/claude-lens-pages.md §11 (binding page contract); specs/issues/P4-16-explore-page.md; specs/pages/explore.html (visual acceptance target)
 > **Type:** feature (brownfield new feature)
 
 ## Architecture Summary

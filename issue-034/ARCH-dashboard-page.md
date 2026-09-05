@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-18
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** `specs/claude-lens-pages.md` §0–§1, `specs/claude-lens-plan.md` #P4-2, and `specs/issues/P4-2-dashboard-page.md`
+> **Requirements source:** `docs/claude-lens-pages.md` §0–§1, `docs/claude-lens-plan.md` #P4-2, and `specs/issues/P4-2-dashboard-page.md`
 > **Type:** feature (brownfield)
 >
 > **Contributor annotation:** **[Sol]** marks content added or materially revised by Sol during the code-grounded architecture audit on 2026-07-18. The audit retained the original Dashboard direction but corrected boundaries and assumptions after walking the current implementation.
@@ -19,8 +19,8 @@ The Dashboard remains a composition of section-level React containers over the e
 
 | ID | Inferred Requirement | Source |
 |---|---|---|
-| R1 | Render all 12 Dashboard sections using real repository data; the pages table is binding where it differs from the mockup. | `specs/claude-lens-pages.md` §1; issue #34 |
-| R2 | Preserve the global analytics contract: URL filters, deltas, sparklines, time grains, unit switching, compare overlays, drill links, and honest empty states. | `specs/claude-lens-pages.md` §0 |
+| R1 | Render all 12 Dashboard sections using real repository data; the pages table is binding where it differs from the mockup. | `docs/claude-lens-pages.md` §1; issue #34 |
+| R2 | Preserve the global analytics contract: URL filters, deltas, sparklines, time grains, unit switching, compare overlays, drill links, and honest empty states. | `docs/claude-lens-pages.md` §0 |
 | R3 | Keep transcript-only behavior useful and label computed/estimated/unavailable values without fabricating premium observations. | pages data-source legend and tier rules |
 | R4 | Serve recent/top/record session data through a reusable server boundary rather than a Dashboard-specific aggregate. | current `Store.listSessions()` shape; “pages are cheap” architecture principle |
 | R5 | Detect expensive turns against the user-wide historical median and make the detector reusable by Session Detail. | #P4-2 issue scope; pages §10 anomaly threshold row |
@@ -375,7 +375,7 @@ _The concrete answer to "where does this land in the codebase?" — produced dur
 | `client/src/routes.ts` | Existing `/`, `/sessions`, `/sessions/:id`, `/cache`, `/trends`, `/health`, and `/settings` paths define every drill target |
 | `shared/ws-protocol.ts` and server WS modules | Message vocabulary remains unchanged while client invalidation coverage expands |
 | `cypress/e2e/steel-thread.cy.ts` | Its existing Dashboard/chart assumptions must continue to pass after the stub is replaced |
-| `specs/claude-lens-plan.md` and Phase 4 issue records | They still describe `/api/sessions` under #P4-4; implementation must recognize it has already landed through #P4-2 rather than recreate it |
+| `docs/claude-lens-plan.md` and Phase 4 issue records | They still describe `/api/sessions` under #P4-4; implementation must recognize it has already landed through #P4-2 rather than recreate it |
 
 ## Areas of Impact
 

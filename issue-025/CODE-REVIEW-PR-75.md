@@ -10,7 +10,7 @@
 | **Tech Stack** | TypeScript (strict), Node.js, Vitest — no HTTP/DB/React in this diff |
 | **Checks Run** | task-completion, code-quality, test-coverage, typescript-strictness, error-handling |
 | **Checks Skipped** | security (no auth/user-input surface), performance (no DB/network, budget already reasoned in ARCH), documentation (internal module, no public API yet), config-dependencies (no new deps/config), runtime-behavior/async-patterns/react-patterns/express-patterns/database-patterns/migration/accessibility (none apply — no async/React/Express/DB files, no breaking API) |
-| **Files Changed** | 8 code files (`server/metrics/{grain,dimensions,measures,engine}.ts` + 4 `.test.ts`), scoped out: `specs/architecture/ARCH-metrics-engine.md`, `specs/claude-lens-plan.md`, `specs/context/25.md` |
+| **Files Changed** | 8 code files (`server/metrics/{grain,dimensions,measures,engine}.ts` + 4 `.test.ts`), scoped out: `specs/architecture/ARCH-metrics-engine.md`, `docs/claude-lens-plan.md`, `specs/context/25.md` |
 | **Lines Changed** | +1900 / -0 (code files: ~1321 of that) |
 
 ## Review Process

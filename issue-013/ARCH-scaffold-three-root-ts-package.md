@@ -46,7 +46,7 @@ claude-lens/
 typecheck graph: `tsc -b` builds `shared` → then `server` and `client` (which reference it).
 
 **Added vs modified:** everything above is new except `.gitignore` (add two ignore lines) and the two
-spec docs edited for R8 (`specs/claude-lens-architecture.md`, `specs/claude-lens-plan.md`).
+spec docs edited for R8 (`docs/claude-lens-architecture.md`, `docs/claude-lens-plan.md`).
 
 ## Tech Choices
 
@@ -129,8 +129,8 @@ real modules do.
 | Path | What changes here |
 |------|-------------------|
 | `.gitignore` | Add `dist/` and `*.tsbuildinfo` (build/incremental artifacts) |
-| `specs/claude-lens-architecture.md` | **R8:** §1 constraint table + body "Bundle targets Node ≥ 18" → "≥ 22"; §12 esbuild `--target=node18` → `--target=node22` |
-| `specs/claude-lens-plan.md` | **R8:** decisions-log row (2026-07-10) recording the ≥18→≥22 raise; note the #P1-3 CI Node-version source follow-up (now that `.nvmrc` is dropped and the floor is 22) |
+| `docs/claude-lens-architecture.md` | **R8:** §1 constraint table + body "Bundle targets Node ≥ 18" → "≥ 22"; §12 esbuild `--target=node18` → `--target=node22` |
+| `docs/claude-lens-plan.md` | **R8:** decisions-log row (2026-07-10) recording the ≥18→≥22 raise; note the #P1-3 CI Node-version source follow-up (now that `.nvmrc` is dropped and the floor is 22) |
 
 ### Deleted / replaced
 
@@ -241,7 +241,7 @@ rationale so it isn't re-litigated.
 > **Priority:** high
 > **Depends on:** None
 > **Satisfies REQs:** R8
-> **Footprint slice:** Modified: `specs/claude-lens-architecture.md` (§1, §12), `specs/claude-lens-plan.md` (decisions log)
+> **Footprint slice:** Modified: `docs/claude-lens-architecture.md` (§1, §12), `docs/claude-lens-plan.md` (decisions log)
 > **High-risk areas touched:** None (Areas of Impact: "Spec docs" — Low risk, internal docs only)
 
 ### Description
@@ -252,15 +252,15 @@ repo rule that architecture deviations are edited into the doc first, not left i
 
 ### Verification Checklist
 
-- **§1 constraint table updated** — `grep -n "Node ≥ 22" specs/claude-lens-architecture.md` matches
+- **§1 constraint table updated** — `grep -n "Node ≥ 22" docs/claude-lens-architecture.md` matches
   the §1 constraint-table row — expected: 1 match _(verifies R8)_
 - **§1 body updated** — same grep also matches the §1 body sentence ("Bundle targets Node ≥ 22") —
   expected: 2 total matches across the file for "Node ≥ 22" _(verifies R8)_
-- **§12 esbuild target updated** — `grep -n "target=node22" specs/claude-lens-architecture.md`
+- **§12 esbuild target updated** — `grep -n "target=node22" docs/claude-lens-architecture.md`
   matches the §12 esbuild line — expected: 1 match _(verifies R8)_
 - **Old floor fully replaced, not supplemented** — `grep -n "Node ≥ 18\|target=node18"
-  specs/claude-lens-architecture.md` — expected: 0 matches
-- **Plan decisions log updated** — `grep -n "2026-07-10" specs/claude-lens-plan.md` includes a new
+  docs/claude-lens-architecture.md` — expected: 0 matches
+- **Plan decisions log updated** — `grep -n "2026-07-10" docs/claude-lens-plan.md` includes a new
   row referencing #P1-1 and the ≥18→≥22 raise — expected: row present, rationale states Node 18 EOL
   _(verifies R8)_
 - **CI follow-up preserved** — the existing 2026-07-10 decisions-log row about `.nvmrc` being dropped
@@ -269,7 +269,7 @@ repo rule that architecture deviations are edited into the doc first, not left i
 ### Implementation Notes
 
 - **Module(s):** N/A — documentation only.
-- **Pattern reference:** existing decisions-log row format in `specs/claude-lens-plan.md` (dated rows
+- **Pattern reference:** existing decisions-log row format in `docs/claude-lens-plan.md` (dated rows
   with Decision / Where reflected columns).
 - **Key decisions:** ARCH A7 — Node floor ≥22 requires this companion edit; this task *is* A7.
 - **Libraries:** N/A.
@@ -287,9 +287,9 @@ repo rule that architecture deviations are edited into the doc first, not left i
 **New files:** None.
 
 **Modified files:** _(from ARCH "Modified files / modules")_
-- `specs/claude-lens-architecture.md` (§1 constraint table + body "Node ≥ 18" → "≥ 22"; §12
+- `docs/claude-lens-architecture.md` (§1 constraint table + body "Node ≥ 18" → "≥ 22"; §12
   `--target=node18` → `--target=node22`)
-- `specs/claude-lens-plan.md` (new decisions-log row, 2026-07-10, documenting the raise)
+- `docs/claude-lens-plan.md` (new decisions-log row, 2026-07-10, documenting the raise)
 
 **Must NOT modify:**
 - `package.json`, `tsconfig*.json`, `LICENSE`, `.gitignore` (T2/T3 scope)
@@ -377,7 +377,7 @@ in Phase 1+ depends on it.
 **Must NOT modify:**
 - `tsconfig.base.json`, `tsconfig.json`, `shared|server|client/tsconfig.json`,
   `shared/placeholder.ts`, `server/placeholder.ts`, `client/src/placeholder.ts` (T3 scope)
-- `specs/claude-lens-architecture.md`, `specs/claude-lens-plan.md` (T1 scope, already landed)
+- `docs/claude-lens-architecture.md`, `docs/claude-lens-plan.md` (T1 scope, already landed)
 
 ---
 
@@ -483,4 +483,4 @@ emitting any artifacts.
 
 **Must NOT modify:**
 - `package.json` **dependency lists**, `package-lock.json`, `LICENSE`, `.gitignore` (T2 scope, already landed). Note: the `typecheck` script *value* IS modified by T3 (see Modified files above) — only the dependency lists stay T2-owned.
-- `specs/claude-lens-architecture.md`, `specs/claude-lens-plan.md` (T1 scope, already landed)
+- `docs/claude-lens-architecture.md`, `docs/claude-lens-plan.md` (T1 scope, already landed)

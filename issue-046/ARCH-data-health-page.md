@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-21
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** Standalone brief — `specs/issues/P4-14-data-health-page-apihealth.md` (GitHub issue #46) + page spec `specs/claude-lens-pages.md` §9 + architecture spec `specs/claude-lens-architecture.md` §9
+> **Requirements source:** Standalone brief — `specs/issues/P4-14-data-health-page-apihealth.md` (GitHub issue #46) + page spec `docs/claude-lens-pages.md` §9 + architecture spec `docs/claude-lens-architecture.md` §9
 > **Type:** feature
 > **Status:** Architecture accepted; `/api/health` route, `HealthSnapshot` contract, `Store.getHealthSnapshot()`, and the C/B/L `PremiumRollup` shape were already shipped by issue #45 / PR #109 (#P4-13). This document records the *extension* to that seam and the page client.
 
@@ -15,17 +15,17 @@
 | ID  | Inferred Requirement                                                                                  | Source                                              |
 |-----|-------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
 | R1  | Surface a single `/api/health` endpoint that covers both transcript-tier and premium-tier health     | `specs/issues/P4-14-…md` Summary; arch §9           |
-| R2  | Section 1: dedup stats (raw lines → distinct API calls) and pricing coverage (unpriced model list) 🟢 | `specs/claude-lens-pages.md` §9 row 1               |
-| R3  | Section 2: scan coverage (roots scanned, transcripts found/parsed/failed) and sidecar coverage       | `specs/claude-lens-pages.md` §9 row 2 + mockup      |
-| R4  | Section 3: reconciliation of computed vs sampled vs logged $ (now real via `Session.premium`)        | `specs/claude-lens-pages.md` §9 row 3               |
-| R5  | Section 4: boundary / promptId mismatches, unbucketed tails, capture gaps (now partly real)          | `specs/claude-lens-pages.md` §9 row 4               |
-| R6  | Use the existing tier system — locked card for sub-sections with no data; honest "n/a" otherwise     | `specs/claude-lens-architecture.md` §4              |
+| R2  | Section 1: dedup stats (raw lines → distinct API calls) and pricing coverage (unpriced model list) 🟢 | `docs/claude-lens-pages.md` §9 row 1               |
+| R3  | Section 2: scan coverage (roots scanned, transcripts found/parsed/failed) and sidecar coverage       | `docs/claude-lens-pages.md` §9 row 2 + mockup      |
+| R4  | Section 3: reconciliation of computed vs sampled vs logged $ (now real via `Session.premium`)        | `docs/claude-lens-pages.md` §9 row 3               |
+| R5  | Section 4: boundary / promptId mismatches, unbucketed tails, capture gaps (now partly real)          | `docs/claude-lens-pages.md` §9 row 4               |
+| R6  | Use the existing tier system — locked card for sub-sections with no data; honest "n/a" otherwise     | `docs/claude-lens-architecture.md` §4              |
 | R7  | Page renders the mockup's visual sections (`specs/pages/data-health.html`); manual sign-off required  | Issue Acceptance criteria + DoD                     |
 | R8  | Cypress smoke spec: route renders key sections from fixtures; one drill-link lands filtered          | Issue DoD (Phase 4 standing rules)                  |
 | R9  | Component states covered in Storybook (not Cypress) for the 🔴 locked vs 🟢 data variants            | Issue DoD (Phase 4 standing rules)                  |
-| R10 | Page is live — invalidates on session/scan updates, not just on a manual refresh                     | `specs/claude-lens-architecture.md` §7 + §11         |
+| R10 | Page is live — invalidates on session/scan updates, not just on a manual refresh                     | `docs/claude-lens-architecture.md` §7 + §11         |
 | R11 | Malformed-line counters from #P2-2 surface on the page                                              | Issue Acceptance criteria                           |
-| R12 | No new server dependencies; no new metrics-engine route (`/api/health` is store-introspection)       | `specs/claude-lens-architecture.md` §2/§8            |
+| R12 | No new server dependencies; no new metrics-engine route (`/api/health` is store-introspection)       | `docs/claude-lens-architecture.md` §2/§8            |
 
 ## High-Level Structure
 
@@ -454,8 +454,8 @@ _Run: `/generate-tasks from: specs/architecture/ARCH-data-health-page.md`_
 
 - Issue: `specs/issues/P4-14-data-health-page-apihealth.md` (issue #46)
 - Context: `specs/context/46.md`
-- Spec: `specs/claude-lens-pages.md` §9 (Data Health) — binding over `specs/pages/data-health.html`
-- Spec: `specs/claude-lens-architecture.md` §9 (`GET /api/health`)
+- Spec: `docs/claude-lens-pages.md` §9 (Data Health) — binding over `specs/pages/data-health.html`
+- Spec: `docs/claude-lens-architecture.md` §9 (`GET /api/health`)
 - Sister artifact: `specs/architecture/ARCH-45.md` (premium tier — the foundation this task extends)
 - Sister code (existing): `server/routes/health.ts`, `server/store/store.ts` (Store), `shared/health-contract.ts`, `client/src/pages/PageStub.tsx`, `client/src/routes.ts`
 - Sister patterns: `client/src/pages/models/LockedLinesPerCost.tsx` (locked card), `client/src/pages/projects/Projects.tsx` (shim pattern), `client/src/pages/dashboard/StatCardsRow.tsx` (stats row), `client/src/pages/dashboard/SavingsDecomposition.tsx` (split-bar panel)

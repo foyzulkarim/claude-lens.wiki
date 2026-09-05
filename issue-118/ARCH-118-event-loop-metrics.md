@@ -21,7 +21,7 @@ to `O(calls+turns+sessions)` bucketing + `O(cells × measures)` aggregation, hit
 #P5-1 <100ms query target. The change is contained to `server/metrics/engine.ts` (no
 shared-contract, parser, or store change), plus an extension to `server/ingest/benchmark.ts`
 that exercises the pathological query shapes so this regresses loudly, and a new benchmark
-row in `specs/claude-lens-plan.md`. This mirrors the analogous inversion already done for
+row in `docs/claude-lens-plan.md`. This mirrors the analogous inversion already done for
 distribution mode (the ARCH T1 session-scope index) and keeps the engine single-threaded
 per architecture §5.7.
 
@@ -164,7 +164,7 @@ _Brownfield refactor — the center of gravity. Real paths, read back below._
 | `server/metrics/engine.ts` | Replace the `measure×group×bucket` `scopeFor` loop (`:317-329`) with a single-pass `buildCellScopes` + dense aggregation over `enumerateBuckets`; parse each call/turn/session timestamp once. `scopeFor` (`:241`) is retained **only** for its `bucketStartMs === null` callers in the distribution/non-time path, or removed if all callers migrate — confirm during implement. |
 | `server/ingest/benchmark.ts` | Add a query-latency phase: after ingest settles, build `MetricsInput` from the store (`listCalls`/`listTurns`/`listSessions`, default pricing, empty `gateSummaries`) and time `metrics()` over the pathological shapes from the issue repro (all-time day+compare+ma7 multi-measure/multi-dim; all-time hour × model breakdown). Print + plan-log a row. |
 | `server/metrics/engine.test.ts` | Add cases pinning the wide-range/hour-grain/breakdown/compare output so the inversion is proven equivalent (see Risk §). |
-| `specs/claude-lens-plan.md` | New benchmark-log row recording query latencies (before/after) for the pathological shapes, under the #P5-1 table (or a #118 sibling row). |
+| `docs/claude-lens-plan.md` | New benchmark-log row recording query latencies (before/after) for the pathological shapes, under the #P5-1 table (or a #118 sibling row). |
 | `package.json` | Possibly a `bench:query` script (or fold query timing into `bench:ingest`) — decide in implement; low-risk. |
 
 ### Deleted / replaced

@@ -2,7 +2,7 @@
 
 > **Date:** 2026-07-13
 > **Phase:** 2 of 5 (System Architecture)
-> **Requirements source:** `specs/claude-lens-plan.md` #P2-2 (issue #19); field evidence from `specs/claude-lens-data-model.md` §3.1/§3.2 and `specs/claude-lens-field-definitions.md` §B/§C; contracts from `shared/types.ts` (#P2-1)
+> **Requirements source:** `docs/claude-lens-plan.md` #P2-2 (issue #19); field evidence from `docs/claude-lens-data-model.md` §3.1/§3.2 and `docs/claude-lens-field-definitions.md` §B/§C; contracts from `shared/types.ts` (#P2-1)
 > **Type:** feature
 
 ## Architecture Summary
@@ -201,7 +201,7 @@ N/A — greenfield module, no existing behavior to regress.
 > **Effort:** m
 > **Priority:** high
 > **Depends on:** None
-> **Satisfies REQs:** N/A — no REQ linked; traces to `specs/claude-lens-plan.md` #P2-2 (issue #19)
+> **Satisfies REQs:** N/A — no REQ linked; traces to `docs/claude-lens-plan.md` #P2-2 (issue #19)
 > **Footprint slice:** New: `server/ingest/parse-transcript.ts`, `server/ingest/parse-transcript.test.ts`, `test/fixtures/projects/<project-slug>/<uuid>.jsonl` ×3, `test/fixtures/README.md`
 > **High-risk areas touched:** None (all ARCH Areas of Impact are Low risk)
 

@@ -24,6 +24,6 @@ work started.)
 
 Not shipped. Phase 4's exit criteria still name "#P4-18 flows green in CI", so this is a real,
 knowingly-accepted gap in the phase's exit guard rather than work that landed elsewhere — the
-cross-page journeys are unverified end-to-end. `specs/claude-lens-plan.md` carries the task as `[x]`
+cross-page journeys are unverified end-to-end. `docs/claude-lens-plan.md` carries the task as `[x]`
 with a drift note recording the 2026-07-21 close. Reopen with the five journeys as concrete scope if
 cross-page regression coverage becomes worth the harness cost.
